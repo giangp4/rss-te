@@ -1,8 +1,64 @@
 [
   {
+    "guid": "613ad759-04d6-4212-a6e9-553c393368c9",
+    "title": "Why kids love (and parents hate) “Dog Man”",
+    "link": "https://www.economist.com/culture/2026/11/30/why-kids-love-and-parents-hate-dog-man",
+    "pubdate": "Mon, 30 Nov 2026 18:10:20 +0000",
+    "description": "Dav Pilkey’s canine creation is filthy but fun",
+    "section": "culture"
+  },
+  {
+    "guid": "7ce40b59-1652-4f59-bcaf-ceff10a7c113",
+    "title": "Bartleby newsletter: Your best manager",
+    "link": "https://www.economist.com/business/2026/11/30/bartleby-newsletter-your-best-manager",
+    "pubdate": "Mon, 30 Nov 2026 14:51:39 +0000",
+    "description": "Andrew Palmer, Bartleby columnist, rounds up readers’ emails about their best bosses",
+    "section": "business"
+  },
+  {
+    "guid": "d298d4a4-4169-465b-b0dd-2dec02a7333b",
+    "title": "Cover Story newsletter: Robots will have a staggering economic impact",
+    "link": "https://www.economist.com/the-world-this-week/2026/11/30/cover-story-newsletter-robots-will-have-a-staggering-economic-impact",
+    "pubdate": "Mon, 30 Nov 2026 13:09:57 +0000",
+    "description": "An exclusive look at how we designed our cover",
+    "section": "the-world-this-week"
+  },
+  {
+    "guid": "4e1c4ee4-ee8b-435c-bbe6-7cedbb54f582",
+    "title": "Reign in Spain: the right wins victory",
+    "link": "https://www.economist.com/podcasts/2026/11/30/reign-in-spain-the-right-wins-victory",
+    "pubdate": "Mon, 30 Nov 2026 11:17:28 +0000",
+    "description": "Also on the daily podcast: Violence rises in Colombia and onions futures",
+    "section": "podcasts"
+  },
+  {
+    "guid": "e4ca3154-ba8b-4c19-9453-31ba5c21eb73",
+    "title": "How androids will change the world",
+    "link": "https://www.economist.com/podcasts/2026/11/30/how-androids-will-change-the-world",
+    "pubdate": "Mon, 30 Nov 2026 09:53:37 +0000",
+    "description": "A handpicked article read aloud from the latest issue of The Economist",
+    "section": "podcasts"
+  },
+  {
+    "guid": "df8a3600-af52-4a2e-a91c-a5147443adce",
+    "title": "Spanish voters eject Pedro Sánchez from power",
+    "link": "https://www.economist.com/europe/2026/11/29/spanish-voters-eject-pedro-sanchez-from-power",
+    "pubdate": "Sun, 29 Nov 2026 22:30:56 +0000",
+    "description": "With a massive turnout, Spain becomes the latest European country to swing right",
+    "section": "europe"
+  },
+  {
+    "guid": "bd27600c-c0e0-4ce1-b0b8-d7e168f11d7d",
+    "title": "America is snatching many of Europe’s best founders",
+    "link": "https://www.economist.com/business/2026/11/29/america-is-snatching-many-of-europes-best-founders",
+    "pubdate": "Sun, 29 Nov 2026 20:53:47 +0000",
+    "description": "To produce more unicorns, the old continent needs to convince its entrepreneurs to stay",
+    "section": "business"
+  },
+  {
     "guid": "46452630-3e07-4a0b-9248-35bc6e8d67ce",
-    "title": "Why El Niño spells famine for the Horn of Africa",
-    "link": "https://www.economist.com/middle-east-and-africa/2026/11/29/why-el-nino-spells-famine-for-the-horn-of-africa",
+    "title": "Famine may strike four countries in the Horn of Africa all at once",
+    "link": "https://www.economist.com/middle-east-and-africa/2026/11/29/famine-may-strike-four-countries-in-the-horn-of-africa-all-at-once",
     "pubdate": "Sun, 29 Nov 2026 12:53:51 +0000",
     "description": "Climate, conflict and callousness are pushing the region towards disaster",
     "section": "middle-east-and-africa"
