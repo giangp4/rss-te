@@ -1,5 +1,181 @@
 [
   {
+    "guid": "9f11f4e7-c908-49da-b8b0-cb30e5bda02f",
+    "title": "Warren Buffett was America’s greatest investor",
+    "link": "https://www.economist.com/obituary/2026/12/01/warren-buffett-was-americas-greatest-investor",
+    "pubdate": "Tue, 01 Dec 2026 23:59:38 +0000",
+    "description": "The oracle of Omaha amassed a fortune—then gave it away",
+    "section": "obituary"
+  },
+  {
+    "guid": "763e9d35-e7a6-458e-afb4-f7e857e58d82",
+    "title": "Lula’s new money man must pull Brazil back from the brink",
+    "link": "https://www.economist.com/the-americas/2026/12/01/lulas-new-money-man-must-pull-brazil-back-from-the-brink",
+    "pubdate": "Tue, 01 Dec 2026 22:15:47 +0000",
+    "description": "Dramatic reform is required",
+    "section": "the-americas"
+  },
+  {
+    "guid": "2e33bf36-1d4f-4cd3-9734-e20d839d5f3c",
+    "title": "Michael Caine’s five best performances",
+    "link": "https://www.economist.com/culture/2026/12/01/michael-caines-five-best-performances",
+    "pubdate": "Tue, 01 Dec 2026 21:26:34 +0000",
+    "description": "We look back at a British icon",
+    "section": "culture"
+  },
+  {
+    "guid": "4cccd3b0-1293-4916-a9e0-3dc5f6c86398",
+    "title": "China’s communists have too much faith in the stock market",
+    "link": "https://www.economist.com/finance-and-economics/2026/12/01/chinas-communists-have-too-much-faith-in-the-stock-market",
+    "pubdate": "Tue, 01 Dec 2026 20:29:23 +0000",
+    "description": "They see share prices as a test of their “performance legitimacy”",
+    "section": "finance-and-economics"
+  },
+  {
+    "guid": "9ed68058-41cf-412f-b10c-8b96160d7e28",
+    "title": "China fears being caught in the crossfire of American politics",
+    "link": "https://www.economist.com/international/2026/12/01/china-fears-being-caught-in-the-crossfire-of-american-politics",
+    "pubdate": "Tue, 01 Dec 2026 19:56:34 +0000",
+    "description": "A backlash against AI in America will hurt China, too",
+    "section": "international"
+  },
+  {
+    "guid": "bfc9df5d-8fbd-4952-a7ae-4f91dfdc0eb5",
+    "title": "Youngsters are AI-proofing their future careers",
+    "link": "https://www.economist.com/finance-and-economics/2026/12/01/youngsters-are-ai-proofing-their-future-careers",
+    "pubdate": "Tue, 01 Dec 2026 19:47:54 +0000",
+    "description": "Even before the technology disrupts the jobs market, they are changing what they learn",
+    "section": "finance-and-economics"
+  },
+  {
+    "guid": "893f992d-8c03-4f2f-af20-9303d8414ce1",
+    "title": "Are AI models putting cryptography at risk?",
+    "link": "https://www.economist.com/science-and-technology/2026/12/01/are-ai-models-putting-cryptography-at-risk",
+    "pubdate": "Tue, 01 Dec 2026 19:24:38 +0000",
+    "description": "There is reason to worry. But Anthropic’s latest results do not threaten today’s security systems",
+    "section": "science-and-technology"
+  },
+  {
+    "guid": "8f3f7a7b-b987-4b95-b7ac-10442237720b",
+    "title": "Blighty newsletter: Can the Netflix Tax save the BBC?",
+    "link": "https://www.economist.com/britain/2026/12/01/blighty-newsletter-can-the-netflix-tax-save-the-bbc",
+    "pubdate": "Tue, 01 Dec 2026 18:13:06 +0000",
+    "description": "In Britain an obligation has become voluntary, argues Duncan Robinson, our political editor and Bagehot columnist",
+    "section": "britain"
+  },
+  {
+    "guid": "615bd46b-5408-43c1-bd2d-da54f5d59eff",
+    "title": "Could Europe go soft on Ukraine?",
+    "link": "https://www.economist.com/europe/2026/12/01/could-europe-go-soft-on-ukraine",
+    "pubdate": "Tue, 01 Dec 2026 18:03:47 +0000",
+    "description": "Most governments remain robust, but some voters are wobbling",
+    "section": "europe"
+  },
+  {
+    "guid": "daa87906-a834-4aa5-b765-40e9c7f72137",
+    "title": "America’s new chip controls will hit China’s AI industry hard",
+    "link": "https://www.economist.com/business/2026/12/01/americas-new-chip-controls-will-hit-chinas-ai-industry-hard",
+    "pubdate": "Tue, 01 Dec 2026 17:56:52 +0000",
+    "description": "But their effect will be temporary",
+    "section": "business"
+  },
+  {
+    "guid": "292291cc-82ec-47ac-936d-62ae9af0d749",
+    "title": "How China influences petrol prices",
+    "link": "https://www.economist.com/podcasts/2026/12/01/how-china-influences-petrol-prices",
+    "pubdate": "Tue, 01 Dec 2026 16:47:35 +0000",
+    "description": "Our weekly podcast on China. This week: China saved the world from an energy-price crisis in 2026. Will it do so again?",
+    "section": "podcasts"
+  },
+  {
+    "guid": "2a3de345-e77d-471f-95eb-8f62a11de1e4",
+    "title": "And The Economist’s word of the year for 2026 is...",
+    "link": "https://www.economist.com/culture/2026/12/01/and-the-economists-word-of-the-year-for-2026-is",
+    "pubdate": "Tue, 01 Dec 2026 15:21:34 +0000",
+    "description": "Fit for an age of extremes",
+    "section": "culture"
+  },
+  {
+    "guid": "120b756e-18ca-46bf-a760-92931406cb8a",
+    "title": "The War Room newsletter: China’s shifting nuclear strategy",
+    "link": "https://www.economist.com/china/2026/12/01/the-war-room-newsletter-chinas-shifting-nuclear-strategy",
+    "pubdate": "Tue, 01 Dec 2026 11:00:29 +0000",
+    "description": "Alex Turner, our defence editor, looks at why China is adding tactical nukes to its arsenal",
+    "section": "china"
+  },
+  {
+    "guid": "6118fa9f-0330-4ba0-8c5c-12994e08f69c",
+    "title": "What explained Vox’s success in Spain?",
+    "link": "https://www.economist.com/graphic-detail/2026/12/01/what-explained-voxs-success-in-spain",
+    "pubdate": "Tue, 01 Dec 2026 10:26:29 +0000",
+    "description": "Our data show angry young men helped the populist-right party to its best result",
+    "section": "graphic-detail"
+  },
+  {
+    "guid": "db9f325c-2c7a-4935-a17b-e04e7eaff7bb",
+    "title": "Jensen hedges? Time to face Congress",
+    "link": "https://www.economist.com/podcasts/2026/12/01/jensen-hedges-time-to-face-congress",
+    "pubdate": "Tue, 01 Dec 2026 10:21:32 +0000",
+    "description": "Also on the daily podcast: Are English flags racist and teenagers talk AI",
+    "section": "podcasts"
+  },
+  {
+    "guid": "19dad542-725b-4324-9bab-0395b14c58f6",
+    "title": "Why are young people having less sex?",
+    "link": "https://www.economist.com/podcasts/2026/12/01/why-are-young-people-having-less-sex",
+    "pubdate": "Tue, 01 Dec 2026 09:36:47 +0000",
+    "description": "A handpicked article read aloud from the latest issue of The Economist",
+    "section": "podcasts"
+  },
+  {
+    "guid": "20fb493d-52cc-47c7-97ce-6523b44dca79",
+    "title": "Spain’s election shows how bad housing policy poisons politics",
+    "link": "https://www.economist.com/leaders/2026/11/30/spains-election-shows-how-bad-housing-policy-poisons-politics",
+    "pubdate": "Mon, 30 Nov 2026 21:43:45 +0000",
+    "description": "Pedro Sánchez lost because he welcomed immigrants but did not let anyone build homes for them",
+    "section": "leaders"
+  },
+  {
+    "guid": "7be275f7-454f-446d-80df-1fe47b9abe05",
+    "title": "Xi Jinping’s purges unnerve officials and puzzle everyone else",
+    "link": "https://www.economist.com/china/2026/11/30/xi-jinpings-purges-unnerve-officials-and-puzzle-everyone-else",
+    "pubdate": "Mon, 30 Nov 2026 21:40:17 +0000",
+    "description": "Rumours fill the silence after the toppling of Shanghai’s party chief",
+    "section": "china"
+  },
+  {
+    "guid": "944b068e-7e53-46f8-b31a-1ef0ddd03615",
+    "title": "China’s AI entrepreneurs are trying to leave the country",
+    "link": "https://www.economist.com/china/2026/11/30/chinas-ai-entrepreneurs-are-trying-to-leave-the-country",
+    "pubdate": "Mon, 30 Nov 2026 21:33:04 +0000",
+    "description": "Like America, it is having trouble keeping its most advanced technology at home",
+    "section": "china"
+  },
+  {
+    "guid": "3317326f-387d-4c7c-8d14-5c811cdc879f",
+    "title": "Binyamin Netanyahu is determined to cling to power",
+    "link": "https://www.economist.com/middle-east-and-africa/2026/11/30/binyamin-netanyahu-is-determined-to-cling-to-power",
+    "pubdate": "Mon, 30 Nov 2026 21:03:53 +0000",
+    "description": "He is ready to threaten more war with Iran to do so",
+    "section": "middle-east-and-africa"
+  },
+  {
+    "guid": "c22b4160-0a0b-4f79-b5da-e72717b62ebe",
+    "title": "Watermarking AI-generated text is getting easier",
+    "link": "https://www.economist.com/science-and-technology/2026/11/30/watermarking-ai-generated-text-is-getting-easier",
+    "pubdate": "Mon, 30 Nov 2026 19:41:54 +0000",
+    "description": "But tech companies are proving reluctant to sign their output",
+    "section": "science-and-technology"
+  },
+  {
+    "guid": "a7bb9830-850a-4e6c-af77-3cb5a94555d4",
+    "title": "Meat is getting more expensive—except pork",
+    "link": "https://www.economist.com/finance-and-economics/2026/11/30/meat-is-getting-more-expensive-except-pork",
+    "pubdate": "Mon, 30 Nov 2026 19:14:44 +0000",
+    "description": "Pigs no longer bring home the bacon",
+    "section": "finance-and-economics"
+  },
+  {
     "guid": "613ad759-04d6-4212-a6e9-553c393368c9",
     "title": "Why kids love (and parents hate) “Dog Man”",
     "link": "https://www.economist.com/culture/2026/11/30/why-kids-love-and-parents-hate-dog-man",
