@@ -1,5 +1,117 @@
 [
   {
+    "guid": "f628c53d-9f8d-4f94-b0b7-4a42c61155e6",
+    "title": "Unpacking Warren Buffett’s remarkable record",
+    "link": "https://www.economist.com/finance-and-economics/2026/12/02/unpacking-warren-buffetts-remarkable-record",
+    "pubdate": "Wed, 02 Dec 2026 22:49:25 +0000",
+    "description": "He knew what to value. Usually, the market came to agree",
+    "section": "finance-and-economics"
+  },
+  {
+    "guid": "491f27c5-cc8c-4f49-b4d2-44d036b7c5d9",
+    "title": "Leopold Aschenbrenner’s letter is wacky—and important",
+    "link": "https://www.economist.com/business/2026/12/02/leopold-aschenbrenners-letter-is-wacky-and-important",
+    "pubdate": "Wed, 02 Dec 2026 22:34:41 +0000",
+    "description": "It encapsulates the diverging views of Silicon Valley and Wall Street",
+    "section": "business"
+  },
+  {
+    "guid": "5dd8e741-ba74-49b9-91b4-e7f421994611",
+    "title": "Not all America’s new chip curbs on China are well-advised",
+    "link": "https://www.economist.com/business/2026/12/02/not-all-americas-new-chip-curbs-on-china-are-well-advised",
+    "pubdate": "Wed, 02 Dec 2026 20:09:33 +0000",
+    "description": "The MATCH Act will harm companies such as ASML—and achieve little",
+    "section": "business"
+  },
+  {
+    "guid": "76d9e2b8-e375-4084-8706-1757b28aac17",
+    "title": "Get a move on, Gadi Eisenkot",
+    "link": "https://www.economist.com/leaders/2026/12/02/get-a-move-on-gadi-eisenkot",
+    "pubdate": "Wed, 02 Dec 2026 19:40:10 +0000",
+    "description": "Israel needs a new government—and fast",
+    "section": "leaders"
+  },
+  {
+    "guid": "b1a0a827-66bc-4c56-9d9b-cba2b10227b4",
+    "title": "AI is coming for cryptography",
+    "link": "https://www.economist.com/podcasts/2026/12/02/ai-is-coming-for-cryptography",
+    "pubdate": "Wed, 02 Dec 2026 19:00:15 +0000",
+    "description": "Our podcast on science and technology. This week, is the maths that keeps the internet private in danger?",
+    "section": "podcasts"
+  },
+  {
+    "guid": "22e119dd-b8b4-479c-9f8d-cf5e983e881d",
+    "title": "Companies are trialling ways to refill vehicles’ batteries as they drive",
+    "link": "https://www.economist.com/science-and-technology/2026/12/02/companies-are-trialling-ways-to-refill-vehicles-batteries-as-they-drive",
+    "pubdate": "Wed, 02 Dec 2026 18:01:57 +0000",
+    "description": "It is the latest incarnation of an old idea",
+    "section": "science-and-technology"
+  },
+  {
+    "guid": "79517501-d02d-4652-a5bc-1ad9ba99ed8f",
+    "title": "What makes eggshells easier to break from the inside than the outside?",
+    "link": "https://www.economist.com/science-and-technology/2026/12/02/what-makes-eggshells-easier-to-break-from-the-inside-than-the-outside",
+    "pubdate": "Wed, 02 Dec 2026 17:15:04 +0000",
+    "description": "Researchers have finally cracked it",
+    "section": "science-and-technology"
+  },
+  {
+    "guid": "047db8c2-07c7-44a2-a0e9-55ca6333a149",
+    "title": "Kim Jong Un wants China’s blessing of North Korea’s nukes",
+    "link": "https://www.economist.com/china/2026/12/02/kim-jong-un-wants-chinas-blessing-of-north-koreas-nukes",
+    "pubdate": "Wed, 02 Dec 2026 16:23:15 +0000",
+    "description": "That matters more than rekindling his bromance with Donald Trump",
+    "section": "china"
+  },
+  {
+    "guid": "19d7d692-b1a2-4e8e-95f5-656c93274505",
+    "title": "The world’s least likely AI champion",
+    "link": "https://www.economist.com/asia/2026/12/02/the-worlds-least-likely-ai-champion",
+    "pubdate": "Wed, 02 Dec 2026 15:43:20 +0000",
+    "description": "A central Asian country betting on AI-fuelled governance",
+    "section": "asia"
+  },
+  {
+    "guid": "52cf1c8f-0473-44dc-b937-7d5e950cf7a8",
+    "title": "The Democrats’ plans to help Ukraine",
+    "link": "https://www.economist.com/united-states/2026/12/02/the-democrats-plans-to-help-ukraine",
+    "pubdate": "Wed, 02 Dec 2026 13:21:08 +0000",
+    "description": "Expect bills, investigations and setbacks",
+    "section": "united-states"
+  },
+  {
+    "guid": "710f8a40-c2d0-4f2c-a5aa-fcdf7ac4c40b",
+    "title": "Middle East Dispatch newsletter: Taking the Palestinian-Israeli pulse",
+    "link": "https://www.economist.com/middle-east-and-africa/2026/12/02/middle-east-dispatch-newsletter-taking-the-palestinian-israeli-pulse",
+    "pubdate": "Wed, 02 Dec 2026 12:20:43 +0000",
+    "description": "Anshel Pfeffer, our Israel correspondent, looks at what polling reveals about the diversity of opinions on each side",
+    "section": "middle-east-and-africa"
+  },
+  {
+    "guid": "055233c7-2b10-474b-8e7a-98aa1ed239f9",
+    "title": "Prophet and loss: remembering Warren Buffett",
+    "link": "https://www.economist.com/podcasts/2026/12/02/prophet-and-loss-remembering-warren-buffett",
+    "pubdate": "Wed, 02 Dec 2026 11:17:56 +0000",
+    "description": "Also on the daily podcast: Kim visits China and the importance of wine",
+    "section": "podcasts"
+  },
+  {
+    "guid": "726f43f5-c1af-4efc-8eb1-dfc52eb2b565",
+    "title": "Britain’s biggest chemist is selling medical cannabis",
+    "link": "https://www.economist.com/britain/2026/12/02/britains-biggest-chemist-is-selling-medical-cannabis",
+    "pubdate": "Wed, 02 Dec 2026 10:06:01 +0000",
+    "description": "Convince Boots you need it, and you can buy it through the post",
+    "section": "britain"
+  },
+  {
+    "guid": "69089c79-f6e6-4531-bf6c-5c2d0e98a136",
+    "title": "The cost of lower prices",
+    "link": "https://www.economist.com/podcasts/2026/12/02/the-cost-of-lower-prices",
+    "pubdate": "Wed, 02 Dec 2026 10:04:31 +0000",
+    "description": "A handpicked article read aloud from the latest issue of The Economist",
+    "section": "podcasts"
+  },
+  {
     "guid": "9f11f4e7-c908-49da-b8b0-cb30e5bda02f",
     "title": "Warren Buffett was America’s greatest investor",
     "link": "https://www.economist.com/obituary/2026/12/01/warren-buffett-was-americas-greatest-investor",
