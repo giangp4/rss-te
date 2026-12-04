@@ -1,5 +1,421 @@
 [
   {
+    "guid": "67dd3303-cfd4-44f4-8590-b93bc5a0fcc4",
+    "title": "Gadi willing: a new Israeli government?",
+    "link": "https://www.economist.com/podcasts/2026/12/04/gadi-willing-a-new-israeli-government",
+    "pubdate": "Fri, 04 Dec 2026 11:15:31 +0000",
+    "description": "Also on the daily podcast: Asia’s AI optimism and sumo in America",
+    "section": "podcasts"
+  },
+  {
+    "guid": "7b820f88-8a5a-4eeb-8d2c-16bb311f573f",
+    "title": "Jensen Huang’s testimony raises tricky new questions for Nvidia",
+    "link": "https://www.economist.com/business/2026/12/03/jensen-huangs-testimony-raises-tricky-new-questions-for-nvidia",
+    "pubdate": "Thu, 03 Dec 2026 18:44:40 +0000",
+    "description": "The tech boss failed to settle lawmakers’ doubts",
+    "section": "business"
+  },
+  {
+    "guid": "cb405bfc-62a2-4316-b549-89b162387166",
+    "title": "What to watch this week",
+    "link": "https://www.economist.com/culture/2026/12/03/what-to-watch-this-week",
+    "pubdate": "Thu, 03 Dec 2026 17:37:23 +0000",
+    "description": "Our recommendations this week go back in time",
+    "section": "culture"
+  },
+  {
+    "guid": "e919713f-171b-4897-91ef-a112887f50d3",
+    "title": "The art of the auctioneer",
+    "link": "https://www.economist.com/podcasts/2026/12/03/the-art-of-the-auctioneer",
+    "pubdate": "Thu, 03 Dec 2026 16:45:41 +0000",
+    "description": "Our podcast on markets, the economy and business. This week, where culture meets capitalism",
+    "section": "podcasts"
+  },
+  {
+    "guid": "870779bd-1941-402f-9f30-477be8b7dfd3",
+    "title": "Russia, failing on the front lines, hits Ukraine’s cities instead",
+    "link": "https://www.economist.com/europe/2026/12/03/russia-failing-on-the-front-lines-hits-ukraines-cities-instead",
+    "pubdate": "Thu, 03 Dec 2026 15:03:33 +0000",
+    "description": "Pressure for Ukraine to respond in kind is growing",
+    "section": "europe"
+  },
+  {
+    "guid": "bf7f37fc-f6f3-47fd-b02d-e64f137b1785",
+    "title": "The best TV series of 2026",
+    "link": "https://www.economist.com/culture/2026/12/03/the-best-tv-series-of-2026",
+    "pubdate": "Thu, 03 Dec 2026 13:57:54 +0000",
+    "description": "The year’s top shows include some familiar titles—and some unexpected ones",
+    "section": "culture"
+  },
+  {
+    "guid": "84c0720c-c9c7-4bee-ae34-4437493e471b",
+    "title": "Economic data, commodities and markets",
+    "link": "https://www.economist.com/economic-and-financial-indicators/2026/12/03/economic-data-commodities-and-markets",
+    "pubdate": "Thu, 03 Dec 2026 13:57:54 +0000",
+    "description": "",
+    "section": "economic-and-financial-indicators"
+  },
+  {
+    "guid": "14756985-1513-4b60-905b-2dc66fab7727",
+    "title": "The contradictions of Mario Vargas Llosa",
+    "link": "https://www.economist.com/culture/2026/12/03/the-contradictions-of-mario-vargas-llosa",
+    "pubdate": "Thu, 03 Dec 2026 13:57:54 +0000",
+    "description": "A new biography is revealing about the novelist’s life and work, but wrongheaded about his politics",
+    "section": "culture"
+  },
+  {
+    "guid": "67bc9c3b-3fa2-4d4e-b024-0bbaca07a6d9",
+    "title": "A father of international relations is as relevant today as ever",
+    "link": "https://www.economist.com/culture/2026/12/03/a-father-of-international-relations-is-as-relevant-today-as-ever",
+    "pubdate": "Thu, 03 Dec 2026 13:57:54 +0000",
+    "description": "A new book looking at Hans Morgenthau’s life and legacy is timely",
+    "section": "culture"
+  },
+  {
+    "guid": "dee5f80e-bb94-42ca-ba44-c6e90507c516",
+    "title": "Should you consider checking yourself into tech rehab?",
+    "link": "https://www.economist.com/culture/2026/12/03/should-you-consider-checking-yourself-into-tech-rehab",
+    "pubdate": "Thu, 03 Dec 2026 13:57:54 +0000",
+    "description": "Centres to treat online addictions are becoming more popular. Here is what really happens on the inside",
+    "section": "culture"
+  },
+  {
+    "guid": "9bdf064f-0514-40fe-bf8a-59e26aa493e0",
+    "title": "Lessons for boards from Nvidia and Berkshire Hathaway",
+    "link": "https://www.economist.com/business/2026/12/03/lessons-for-boards-from-nvidia-and-berkshire-hathaway",
+    "pubdate": "Thu, 03 Dec 2026 13:57:54 +0000",
+    "description": "Structure, tenure and liability can all shore up independent-mindedness",
+    "section": "business"
+  },
+  {
+    "guid": "e061f7e8-dbe4-4e2d-a872-0b0860e2789a",
+    "title": "What Bill Gates expects from AI",
+    "link": "https://www.economist.com/business/2026/12/03/what-bill-gates-expects-from-ai",
+    "pubdate": "Thu, 03 Dec 2026 13:57:54 +0000",
+    "description": "An interview with Microsoft’s co-founder",
+    "section": "business"
+  },
+  {
+    "guid": "88d6dd22-6c8a-4330-9c7f-f2939c8ea127",
+    "title": "Marketers are rethinking advertising for the AI age",
+    "link": "https://www.economist.com/business/2026/12/03/marketers-are-rethinking-advertising-for-the-ai-age",
+    "pubdate": "Thu, 03 Dec 2026 13:57:54 +0000",
+    "description": "Silicon Valley is well-placed to cash in",
+    "section": "business"
+  },
+  {
+    "guid": "48acf357-602a-456b-9b9d-066134598c66",
+    "title": "China’s local governments rely ever more on arbitrary fines",
+    "link": "https://www.economist.com/china/2026/12/03/chinas-local-governments-rely-ever-more-on-arbitrary-fines",
+    "pubdate": "Thu, 03 Dec 2026 13:57:54 +0000",
+    "description": "Beijing finds it hard to curb their predatory behaviour",
+    "section": "china"
+  },
+  {
+    "guid": "cdea568c-4828-4eae-8d59-78036d71dffa",
+    "title": "The evacuation of a tiny atoll worries China hawks",
+    "link": "https://www.economist.com/asia/2026/12/03/the-evacuation-of-a-tiny-atoll-worries-china-hawks",
+    "pubdate": "Thu, 03 Dec 2026 13:57:54 +0000",
+    "description": "China has long had its eye on an old wartime airfield in Kiribati",
+    "section": "asia"
+  },
+  {
+    "guid": "d497740e-4fac-459f-a3aa-2c81e4ea7770",
+    "title": "Sweaty nights or mozzie bites?",
+    "link": "https://www.economist.com/the-americas/2026/12/03/sweaty-nights-or-mozzie-bites",
+    "pubdate": "Thu, 03 Dec 2026 13:57:54 +0000",
+    "description": "Blackouts are making Venezuelans furious with the American-backed regime",
+    "section": "the-americas"
+  },
+  {
+    "guid": "30c4964e-d79f-4eca-b2e8-d8ac38adbe7e",
+    "title": "A cock-up leaves Peruvians governed by complete unknowns",
+    "link": "https://www.economist.com/the-americas/2026/12/03/a-cock-up-leaves-peruvians-governed-by-complete-unknowns",
+    "pubdate": "Thu, 03 Dec 2026 13:57:54 +0000",
+    "description": "Should politicians be banned from serving second terms?",
+    "section": "the-americas"
+  },
+  {
+    "guid": "de5d170f-be8d-4583-a4b9-46cc5ad2d030",
+    "title": "Why African wild dogs walk 4,000km",
+    "link": "https://www.economist.com/middle-east-and-africa/2026/12/03/why-african-wild-dogs-walk-4000km",
+    "pubdate": "Thu, 03 Dec 2026 13:57:54 +0000",
+    "description": "The threats facing this endangered species are multiplying",
+    "section": "middle-east-and-africa"
+  },
+  {
+    "guid": "2a63345a-a787-4313-9c0e-2284d78737a7",
+    "title": "Iran’s market in provocative art is booming",
+    "link": "https://www.economist.com/middle-east-and-africa/2026/12/03/irans-market-in-provocative-art-is-booming",
+    "pubdate": "Thu, 03 Dec 2026 13:57:54 +0000",
+    "description": "Gen Z dares to confront economic crisis and repression",
+    "section": "middle-east-and-africa"
+  },
+  {
+    "guid": "c6ac8034-00bc-45c4-8c5b-131b75760b45",
+    "title": "Donald Trump has some fair points about the Smithsonian",
+    "link": "https://www.economist.com/united-states/2026/12/03/donald-trump-has-some-fair-points-about-the-smithsonian",
+    "pubdate": "Thu, 03 Dec 2026 13:57:54 +0000",
+    "description": "But he would rather dictate history than debate it",
+    "section": "united-states"
+  },
+  {
+    "guid": "bae71e80-f293-4415-93b2-2fcb5fc8419a",
+    "title": "The other tech-smuggling scheme",
+    "link": "https://www.economist.com/united-states/2026/12/03/the-other-tech-smuggling-scheme",
+    "pubdate": "Thu, 03 Dec 2026 13:57:54 +0000",
+    "description": "A growing number of heists target cargoes of kit for data centres",
+    "section": "united-states"
+  },
+  {
+    "guid": "9cbae607-6969-407a-87fd-2bf8192dc572",
+    "title": "An opportunity for Democrats to deliver on affordability",
+    "link": "https://www.economist.com/united-states/2026/12/03/an-opportunity-for-democrats-to-deliver-on-affordability",
+    "pubdate": "Thu, 03 Dec 2026 13:57:54 +0000",
+    "description": "Housing offers the party a chance to work with Republicans",
+    "section": "united-states"
+  },
+  {
+    "guid": "507705c3-c329-42e8-8787-e620cd11ccb2",
+    "title": "Donald Trump’s China policy satisfies neither hawks nor doves",
+    "link": "https://www.economist.com/united-states/2026/12/03/donald-trumps-china-policy-satisfies-neither-hawks-nor-doves",
+    "pubdate": "Thu, 03 Dec 2026 13:57:54 +0000",
+    "description": "The president embraces Xi Jinping but is choking off his companies",
+    "section": "united-states"
+  },
+  {
+    "guid": "ae3885a3-1211-4aaf-b3d7-7eea615fdb5b",
+    "title": "Why EU-bashing nationalists need the EU more than ever",
+    "link": "https://www.economist.com/europe/2026/12/03/why-eu-bashing-nationalists-need-the-eu-more-than-ever",
+    "pubdate": "Thu, 03 Dec 2026 13:57:54 +0000",
+    "description": "The paradox of Euro-populism",
+    "section": "europe"
+  },
+  {
+    "guid": "7d70c9f9-bb54-4556-9ece-382d4a455381",
+    "title": "Earn a degree in prison, and you can run for president of Turkey",
+    "link": "https://www.economist.com/europe/2026/12/03/earn-a-degree-in-prison-and-you-can-run-for-president-of-turkey",
+    "pubdate": "Thu, 03 Dec 2026 13:57:54 +0000",
+    "description": "Erdogan’s biggest rival gets around a rule used to disqualify him",
+    "section": "europe"
+  },
+  {
+    "guid": "816c107e-8ffa-469c-a01f-3695cec1173f",
+    "title": "Hungary’s government is off to a decent start",
+    "link": "https://www.economist.com/europe/2026/12/03/hungarys-government-is-off-to-a-decent-start",
+    "pubdate": "Thu, 03 Dec 2026 13:57:54 +0000",
+    "description": "But Peter Magyar knows it will only get harder",
+    "section": "europe"
+  },
+  {
+    "guid": "83f13ae0-20d4-4b12-84fd-700d88698ac2",
+    "title": "Crypto corruption has had a free hand in Ukraine",
+    "link": "https://www.economist.com/europe/2026/12/03/crypto-corruption-has-had-a-free-hand-in-ukraine",
+    "pubdate": "Thu, 03 Dec 2026 13:57:54 +0000",
+    "description": "The country is belatedly regulating the stablecoins its gangsters use",
+    "section": "europe"
+  },
+  {
+    "guid": "3afa26d1-b9e7-4dff-a887-08e65d851f00",
+    "title": "What should Britain do with its monsters?",
+    "link": "https://www.economist.com/britain/2026/12/03/what-should-britain-do-with-its-monsters",
+    "pubdate": "Thu, 03 Dec 2026 13:57:54 +0000",
+    "description": "Its prisons reveal a country trapped between liberalism and barbarism",
+    "section": "britain"
+  },
+  {
+    "guid": "4f76ab66-be55-4efa-b8f3-43b3b958c2de",
+    "title": "Europe is moving right, and Spain is the latest to follow",
+    "link": "https://www.economist.com/europe/2026/12/03/europe-is-moving-right-and-spain-is-the-latest-to-follow",
+    "pubdate": "Thu, 03 Dec 2026 13:57:54 +0000",
+    "description": "Weary of rail crashes and a housing crisis, Spaniards vote out the Socialists",
+    "section": "europe"
+  },
+  {
+    "guid": "7bed8e1b-572c-4cb0-bf2e-27e1f6b96760",
+    "title": "In Britain, adolescence is increasingly interminable",
+    "link": "https://www.economist.com/britain/2026/12/03/in-britain-adolescence-is-increasingly-interminable",
+    "pubdate": "Thu, 03 Dec 2026 13:57:54 +0000",
+    "description": "How traditional",
+    "section": "britain"
+  },
+  {
+    "guid": "7fc7f8a8-c687-4c8b-934c-dad331d11534",
+    "title": "Why do Britons die? Increasingly, it’s a mystery",
+    "link": "https://www.economist.com/britain/2026/12/03/why-do-britons-die-increasingly-its-a-mystery",
+    "pubdate": "Thu, 03 Dec 2026 13:57:54 +0000",
+    "description": "Inquests in England and Wales are failing",
+    "section": "britain"
+  },
+  {
+    "guid": "b94b1bd5-8f70-49d1-8dac-126a7c281696",
+    "title": "Britain’s education secretary has some hopeless ideas",
+    "link": "https://www.economist.com/britain/2026/12/03/britains-education-secretary-has-some-hopeless-ideas",
+    "pubdate": "Thu, 03 Dec 2026 13:57:54 +0000",
+    "description": "Her “department of hope” isn’t even the worst",
+    "section": "britain"
+  },
+  {
+    "guid": "ec6bafe9-ad08-4f1f-bc08-6cda243870d0",
+    "title": "Andy Burnham wants to change Britain’s voting system",
+    "link": "https://www.economist.com/britain/2026/12/03/andy-burnham-wants-to-change-britains-voting-system",
+    "pubdate": "Thu, 03 Dec 2026 13:57:54 +0000",
+    "description": "He might well have a point",
+    "section": "britain"
+  },
+  {
+    "guid": "67c8cad7-a467-4e6f-a235-10dd75b157f7",
+    "title": "The trouble with repeatedly asking investors for cash",
+    "link": "https://www.economist.com/letters/2026/12/03/the-trouble-with-repeatedly-asking-investors-for-cash",
+    "pubdate": "Thu, 03 Dec 2026 13:57:54 +0000",
+    "description": "Also this week, Andy Burnham and the EU, the OECD as a club, hirsute presidents",
+    "section": "letters"
+  },
+  {
+    "guid": "b60eefee-327d-45a7-91a7-4659b0d6ae83",
+    "title": "Politics",
+    "link": "https://www.economist.com/the-world-this-week/2026/12/03/politics",
+    "pubdate": "Thu, 03 Dec 2026 13:57:54 +0000",
+    "description": "",
+    "section": "the-world-this-week"
+  },
+  {
+    "guid": "6ab9a3f7-d479-4b2c-a293-8b56dc6bfbc4",
+    "title": "Business",
+    "link": "https://www.economist.com/the-world-this-week/2026/12/03/business",
+    "pubdate": "Thu, 03 Dec 2026 13:57:54 +0000",
+    "description": "",
+    "section": "the-world-this-week"
+  },
+  {
+    "guid": "9c45194b-a567-4bd0-8c07-6f6bd7d8023c",
+    "title": "If Europe does not treat startups better, it will lose more to America",
+    "link": "https://www.economist.com/leaders/2026/12/03/if-europe-does-not-treat-startups-better-it-will-lose-more-to-america",
+    "pubdate": "Thu, 03 Dec 2026 12:16:18 +0000",
+    "description": "Watering down wise reforms is an act of self-harm",
+    "section": "leaders"
+  },
+  {
+    "guid": "3f0ad253-91d9-44de-b9e4-e813b2750109",
+    "title": "Is AI to blame for the graduate recession?",
+    "link": "https://www.economist.com/finance-and-economics/2026/12/03/is-ai-to-blame-for-the-graduate-recession",
+    "pubdate": "Thu, 03 Dec 2026 12:15:43 +0000",
+    "description": "Trouble may have started with Zoom, not ChatGPT",
+    "section": "finance-and-economics"
+  },
+  {
+    "guid": "df285b61-2b6c-491f-8919-a1f6a011b15d",
+    "title": "China is defying the laws of economics to manufacture ever more",
+    "link": "https://www.economist.com/interactive/briefing/2026/12/03/china-is-defying-the-laws-of-economics-to-manufacture-ever-more",
+    "pubdate": "Thu, 03 Dec 2026 12:10:14 +0000",
+    "description": "Its share of the world’s factories is likely to grow even higher over the next few years",
+    "section": "interactive"
+  },
+  {
+    "guid": "616cca2f-7638-45db-bd46-5e2659f741f1",
+    "title": "Cartoon: Jensen Huang before Congress",
+    "link": "https://www.economist.com/the-world-this-week/2026/12/03/cartoon-jensen-huang-before-congress",
+    "pubdate": "Thu, 03 Dec 2026 11:35:26 +0000",
+    "description": "A lighter take on the news",
+    "section": "the-world-this-week"
+  },
+  {
+    "guid": "a450ae14-ec77-4502-87c9-ef7ee2a52dc6",
+    "title": "Mongolia’s president resigns—but is not quitting the arena",
+    "link": "https://www.economist.com/asia/2026/12/03/mongolias-president-resigns-but-is-not-quitting-the-arena",
+    "pubdate": "Thu, 03 Dec 2026 11:23:53 +0000",
+    "description": "The backdrop is a mining boom",
+    "section": "asia"
+  },
+  {
+    "guid": "ea3492a7-cfa2-4e6a-b515-ab5b528e43ff",
+    "title": "Steppe ahead: Kazakhstan’s AI push",
+    "link": "https://www.economist.com/podcasts/2026/12/03/steppe-ahead-kazakhstans-ai-push",
+    "pubdate": "Thu, 03 Dec 2026 11:19:53 +0000",
+    "description": "Also on the daily podcast: the end of boomer communism and rainforest-fish foodies",
+    "section": "podcasts"
+  },
+  {
+    "guid": "21b0fb08-a742-4c16-9c1a-c89580d76ec0",
+    "title": "Is OPEC about to implode?",
+    "link": "https://www.economist.com/finance-and-economics/2026/12/03/is-opec-about-to-implode",
+    "pubdate": "Thu, 03 Dec 2026 10:23:19 +0000",
+    "description": "Months after the Emirati exit, Iraq is questioning the value of the cartel",
+    "section": "finance-and-economics"
+  },
+  {
+    "guid": "a3479bed-fccd-41c9-a349-5f68f9f149d7",
+    "title": "Warren Buffett’s success was down to discipline and humility, but also to a special operational model",
+    "link": "https://www.economist.com/by-invitation/2026/12/03/warren-buffetts-success-was-down-to-discipline-and-humility-but-also-to-a-special-operational-model",
+    "pubdate": "Thu, 03 Dec 2026 10:21:16 +0000",
+    "description": "Others will continue trying to replicate his approach, and most will fail, writes Mohamed El-Erian",
+    "section": "by-invitation"
+  },
+  {
+    "guid": "7f2fdc82-52f0-4d9c-afb0-e4fd462daf74",
+    "title": "Diversifying supply chains is hard—just ask Europe",
+    "link": "https://www.economist.com/finance-and-economics/2026/12/03/diversifying-supply-chains-is-hard-just-ask-europe",
+    "pubdate": "Thu, 03 Dec 2026 10:19:15 +0000",
+    "description": "The EU is trying to reduce its economic dependencies on China",
+    "section": "finance-and-economics"
+  },
+  {
+    "guid": "40989088-a757-49a3-8e4c-5c481e4f6fc2",
+    "title": "When China makes everything",
+    "link": "https://www.economist.com/leaders/2026/12/03/when-china-makes-everything",
+    "pubdate": "Thu, 03 Dec 2026 10:10:08 +0000",
+    "description": "Other countries must reduce the risks of dependency on an adversary",
+    "section": "leaders"
+  },
+  {
+    "guid": "f01df5ee-576c-41e8-8126-b5a854ba86ae",
+    "title": "In search of an ethics of AI on the battlefield",
+    "link": "https://www.economist.com/international/2026/12/03/in-search-of-an-ethics-of-ai-on-the-battlefield",
+    "pubdate": "Thu, 03 Dec 2026 10:09:55 +0000",
+    "description": "Autonomous weapons can co-exist with the laws and mores of war. But will they?",
+    "section": "international"
+  },
+  {
+    "guid": "7958bbf8-929b-46d8-88e3-0b94ef11c83c",
+    "title": "The world must wake up to the risks of AI and war",
+    "link": "https://www.economist.com/leaders/2026/12/03/the-world-must-wake-up-to-the-risks-of-ai-and-war",
+    "pubdate": "Thu, 03 Dec 2026 10:09:43 +0000",
+    "description": "When everything moves faster, catastrophic errors are harder to avoid",
+    "section": "leaders"
+  },
+  {
+    "guid": "1bdc4bbd-2416-4441-933c-341893a058d3",
+    "title": "China’s obsession with celebrity beauty may have gone too far",
+    "link": "https://www.economist.com/china/2026/12/03/chinas-obsession-with-celebrity-beauty-may-have-gone-too-far",
+    "pubdate": "Thu, 03 Dec 2026 10:03:35 +0000",
+    "description": "It has created a demand for the unvarnished truth",
+    "section": "china"
+  },
+  {
+    "guid": "6ee06741-5488-4aa7-96ab-4934990d0288",
+    "title": "For the first time, America’s population is shrinking",
+    "link": "https://www.economist.com/united-states/2026/12/03/for-the-first-time-americas-population-is-shrinking",
+    "pubdate": "Thu, 03 Dec 2026 10:02:33 +0000",
+    "description": "The country will grapple with a self-inflicted problem",
+    "section": "united-states"
+  },
+  {
+    "guid": "e3397146-d575-434a-93be-1078f5913ca1",
+    "title": "What’s so good about eating on a plane?",
+    "link": "https://www.economist.com/podcasts/2026/12/03/whats-so-good-about-eating-on-a-plane",
+    "pubdate": "Thu, 03 Dec 2026 09:44:50 +0000",
+    "description": "A handpicked article read aloud from the latest issue of The Economist",
+    "section": "podcasts"
+  },
+  {
+    "guid": "4a610c24-d7dd-404f-9c93-95ea8b21dae0",
+    "title": "Does the world really need another “Pride and Prejudice”?",
+    "link": "https://www.economist.com/culture/2026/12/03/does-the-world-really-need-another-pride-and-prejudice",
+    "pubdate": "Thu, 03 Dec 2026 08:02:00 +0000",
+    "description": "Actually, yes. It does",
+    "section": "culture"
+  },
+  {
     "guid": "f628c53d-9f8d-4f94-b0b7-4a42c61155e6",
     "title": "Unpacking Warren Buffett’s remarkable record",
     "link": "https://www.economist.com/finance-and-economics/2026/12/02/unpacking-warren-buffetts-remarkable-record",
@@ -17,10 +433,10 @@
   },
   {
     "guid": "5dd8e741-ba74-49b9-91b4-e7f421994611",
-    "title": "Not all America’s new chip curbs on China are well-advised",
-    "link": "https://www.economist.com/business/2026/12/02/not-all-americas-new-chip-curbs-on-china-are-well-advised",
+    "title": "Not all America’s new chip curbs are well-advised",
+    "link": "https://www.economist.com/business/2026/12/02/not-all-americas-new-chip-curbs-are-well-advised",
     "pubdate": "Wed, 02 Dec 2026 20:09:33 +0000",
-    "description": "The MATCH Act will harm companies such as ASML—and achieve little",
+    "description": "The MATCH Act will do unnecessary harm to companies such as ASML",
     "section": "business"
   },
   {
@@ -33,8 +449,8 @@
   },
   {
     "guid": "b1a0a827-66bc-4c56-9d9b-cba2b10227b4",
-    "title": "AI is coming for cryptography",
-    "link": "https://www.economist.com/podcasts/2026/12/02/ai-is-coming-for-cryptography",
+    "title": "AI is coming for encryption",
+    "link": "https://www.economist.com/podcasts/2026/12/02/ai-is-coming-for-encryption",
     "pubdate": "Wed, 02 Dec 2026 19:00:15 +0000",
     "description": "Our podcast on science and technology. This week, is the maths that keeps the internet private in danger?",
     "section": "podcasts"
@@ -116,7 +532,7 @@
     "title": "Warren Buffett was America’s greatest investor",
     "link": "https://www.economist.com/obituary/2026/12/01/warren-buffett-was-americas-greatest-investor",
     "pubdate": "Tue, 01 Dec 2026 23:59:38 +0000",
-    "description": "The oracle of Omaha amassed a fortune—then gave it away",
+    "description": "The oracle of Omaha amassed a fortune only to give it away",
     "section": "obituary"
   },
   {
@@ -161,10 +577,10 @@
   },
   {
     "guid": "893f992d-8c03-4f2f-af20-9303d8414ce1",
-    "title": "Are AI models putting cryptography at risk?",
-    "link": "https://www.economist.com/science-and-technology/2026/12/01/are-ai-models-putting-cryptography-at-risk",
+    "title": "Artificial intelligence is coming for cryptography",
+    "link": "https://www.economist.com/science-and-technology/2026/12/01/artificial-intelligence-is-coming-for-cryptography",
     "pubdate": "Tue, 01 Dec 2026 19:24:38 +0000",
-    "description": "There is reason to worry. But Anthropic’s latest results do not threaten today’s security systems",
+    "description": "American tech giants urge companies to adopt new-generation encryption",
     "section": "science-and-technology"
   },
   {
@@ -265,10 +681,10 @@
   },
   {
     "guid": "3317326f-387d-4c7c-8d14-5c811cdc879f",
-    "title": "Binyamin Netanyahu is determined to cling to power",
-    "link": "https://www.economist.com/middle-east-and-africa/2026/11/30/binyamin-netanyahu-is-determined-to-cling-to-power",
+    "title": "Gadi Eisenkot is edging closer to power",
+    "link": "https://www.economist.com/middle-east-and-africa/2026/11/30/gadi-eisenkot-is-edging-closer-to-power",
     "pubdate": "Mon, 30 Nov 2026 21:03:53 +0000",
-    "description": "He is ready to threaten more war with Iran to do so",
+    "description": "Binyamin Netanyahu is ready to threaten more war with Iran to stop him",
     "section": "middle-east-and-africa"
   },
   {
@@ -353,10 +769,10 @@
   },
   {
     "guid": "db035685-0522-4784-b0f8-83aa68efbe26",
-    "title": "Taiwan’s ruling party gains ground in local elections",
-    "link": "https://www.economist.com/asia/2026/11/29/taiwans-ruling-party-gains-ground-in-local-elections",
+    "title": "Taiwan’s ruling party gains in local elections",
+    "link": "https://www.economist.com/asia/2026/11/29/taiwans-ruling-party-gains-in-local-elections",
     "pubdate": "Sun, 29 Nov 2026 12:31:23 +0000",
-    "description": "And a reverse for the opposition, which favours closer links with China",
+    "description": "A reverse for the opposition, which favours closer cross-Strait links",
     "section": "asia"
   },
   {
@@ -377,10 +793,10 @@
   },
   {
     "guid": "13091e3d-c332-4e70-94bd-778d0bdcd560",
-    "title": "The first skirmish over the Democrats’ future",
-    "link": "https://www.economist.com/united-states/2026/11/29/the-first-skirmish-over-the-democrats-future",
+    "title": "Democrats choose consistency, for now",
+    "link": "https://www.economist.com/united-states/2026/11/29/democrats-choose-consistency-for-now",
     "pubdate": "Sun, 29 Nov 2026 09:20:30 +0000",
-    "description": "Chris Van Hollen’s challenge to Chuck Schumer is about more than who leads the Senate",
+    "description": "Chris Van Hollen’s challenge to Chuck Schumer was about more than who leads the Senate",
     "section": "united-states"
   },
   {
@@ -417,8 +833,8 @@
   },
   {
     "guid": "f69fe160-6078-4052-b393-0892375ad21f",
-    "title": "How much cardio exercise is too much?",
-    "link": "https://www.economist.com/science-and-technology/2026/11/27/how-much-cardio-exercise-is-too-much",
+    "title": "How much cardio is too much?",
+    "link": "https://www.economist.com/science-and-technology/2026/11/27/how-much-cardio-is-too-much",
     "pubdate": "Fri, 27 Nov 2026 17:34:31 +0000",
     "description": "Overdoing it can affect your heart, but doesn’t seem to kill you",
     "section": "science-and-technology"
