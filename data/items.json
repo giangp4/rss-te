@@ -1,5 +1,61 @@
 [
   {
+    "guid": "55a8ee41-744e-48bc-9466-0d2feb1071c4",
+    "title": "Checks and Balance newsletter: Congress has stirred to life",
+    "link": "https://www.economist.com/united-states/2026/12/05/checks-and-balance-newsletter-congress-has-stirred-to-life",
+    "pubdate": "Sat, 05 Dec 2026 13:09:08 +0000",
+    "description": "Charlotte Howard, our US editor, on how the past week marked a rare show of assertiveness on Capitol Hill",
+    "section": "united-states"
+  },
+  {
+    "guid": "c600772d-debd-4d79-836b-d573521bb676",
+    "title": "Plot Twist newsletter: How to tell the story of a city",
+    "link": "https://www.economist.com/culture/2026/12/05/plot-twist-newsletter-how-to-tell-the-story-of-a-city",
+    "pubdate": "Sat, 05 Dec 2026 12:44:10 +0000",
+    "description": "Rachel Lloyd, our Deputy culture editor, explores how to capture a bustling city in vitrines and wall texts",
+    "section": "culture"
+  },
+  {
+    "guid": "177ac0a4-c516-4d85-9635-4b3d4901109c",
+    "title": "The mis-education of Lauren Southern",
+    "link": "https://www.economist.com/podcasts/2026/12/05/the-mis-education-of-lauren-southern",
+    "pubdate": "Sat, 05 Dec 2026 08:59:31 +0000",
+    "description": "How does a woman get radicalised into the manosphere?",
+    "section": "podcasts"
+  },
+  {
+    "guid": "92dec890-0f45-4c34-ab89-7ab0c6612314",
+    "title": "Can ultra-processed foods be healthy?",
+    "link": "https://www.economist.com/science-and-technology/2026/12/04/can-ultra-processed-foods-be-healthy",
+    "pubdate": "Fri, 04 Dec 2026 21:01:36 +0000",
+    "description": "A new definition from the American government clarifies how",
+    "section": "science-and-technology"
+  },
+  {
+    "guid": "dbcb0f99-20ed-4bd1-99d7-c87d1e9560a8",
+    "title": "Can Congress get its act together?",
+    "link": "https://www.economist.com/podcasts/2026/12/04/can-congress-get-its-act-together",
+    "pubdate": "Fri, 04 Dec 2026 16:35:19 +0000",
+    "description": "Our weekly podcast on America. This week, the potential for bipartisanship in Washington",
+    "section": "podcasts"
+  },
+  {
+    "guid": "9454040b-8d8d-4917-88f7-1bfce56b935d",
+    "title": "Well Informed newsletter: examining the “extreme exercise hypothesis”",
+    "link": "https://www.economist.com/science-and-technology/2026/12/04/well-informed-newsletter-examining-the-extreme-exercise-hypothesis",
+    "pubdate": "Fri, 04 Dec 2026 14:59:27 +0000",
+    "description": "Everyone agrees that exercise is good for you. But Tim Cross, our senior science writer, asks whether you can overdo it",
+    "section": "science-and-technology"
+  },
+  {
+    "guid": "1a670eec-9820-4f0d-a20b-c0a65cf68dd5",
+    "title": "Will the UN’s next leader be its last?",
+    "link": "https://www.economist.com/interactive/1843/2026/12/04/will-the-uns-next-leader-be-its-last",
+    "pubdate": "Fri, 04 Dec 2026 13:59:06 +0000",
+    "description": "With the old world order crumbling, the choice of secretary-general has never felt more consequential",
+    "section": "interactive"
+  },
+  {
     "guid": "67dd3303-cfd4-44f4-8590-b93bc5a0fcc4",
     "title": "Gadi willing: a new Israeli government?",
     "link": "https://www.economist.com/podcasts/2026/12/04/gadi-willing-a-new-israeli-government",
@@ -361,10 +417,10 @@
   },
   {
     "guid": "40989088-a757-49a3-8e4c-5c481e4f6fc2",
-    "title": "When China makes everything",
-    "link": "https://www.economist.com/leaders/2026/12/03/when-china-makes-everything",
+    "title": "Why the world’s democracies must out-manufacture China",
+    "link": "https://www.economist.com/leaders/2026/12/03/why-the-worlds-democracies-must-out-manufacture-china",
     "pubdate": "Thu, 03 Dec 2026 10:10:08 +0000",
-    "description": "Other countries must reduce the risks of dependency on an adversary",
+    "description": "Other countries can reduce their vulnerability",
     "section": "leaders"
   },
   {
