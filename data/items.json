@@ -1,5 +1,133 @@
 [
   {
+    "guid": "99bec5ce-67d8-4939-9066-0b3585e21af4",
+    "title": "The screen-time theory of teenage mental health needs a rethink",
+    "link": "https://www.economist.com/graphic-detail/2026/12/07/the-screen-time-theory-of-teenage-mental-health-needs-a-rethink",
+    "pubdate": "Mon, 07 Dec 2026 18:22:32 +0000",
+    "description": "Our analysis suggests American teens are cheering up without logging off of social media",
+    "section": "graphic-detail"
+  },
+  {
+    "guid": "62ff2803-5256-4376-96a8-684e13d805de",
+    "title": "Letterboxd has transformed how people watch movies",
+    "link": "https://www.economist.com/culture/2026/12/07/letterboxd-has-transformed-how-people-watch-movies",
+    "pubdate": "Mon, 07 Dec 2026 17:43:50 +0000",
+    "description": "Now the review-sharing app has a new owner in the New York Times",
+    "section": "culture"
+  },
+  {
+    "guid": "cf6ff5d5-ac8d-49bc-bb57-721a897c65ec",
+    "title": "Café Europa newsletter: Kyiv, Hanoi and Europe’s soul",
+    "link": "https://www.economist.com/europe/2026/12/07/cafe-europa-newsletter-kyiv-hanoi-and-europes-soul",
+    "pubdate": "Mon, 07 Dec 2026 17:35:52 +0000",
+    "description": "Matt Steinglass, our Europe editor, on the destruction of the European city",
+    "section": "europe"
+  },
+  {
+    "guid": "5acbbe87-56e0-4ee0-9cf4-ef53210d48b2",
+    "title": "Gadi Eisenkot’s bid to form Israel’s government is a risky gamble",
+    "link": "https://www.economist.com/middle-east-and-africa/2026/12/07/gadi-eisenkots-bid-to-form-israels-government-is-a-risky-gamble",
+    "pubdate": "Mon, 07 Dec 2026 17:12:41 +0000",
+    "description": "After weeks of coalition talks, he has a narrow path to power",
+    "section": "middle-east-and-africa"
+  },
+  {
+    "guid": "c8ea83c6-9c01-459c-a4ae-2d9de6ff0d49",
+    "title": "K-Pop diplomacy: how Japan and South Korea are becoming friends",
+    "link": "https://www.economist.com/asia/2026/12/07/k-pop-diplomacy-how-japan-and-south-korea-are-becoming-friends",
+    "pubdate": "Mon, 07 Dec 2026 16:45:27 +0000",
+    "description": "Menacing neighbours, an unreliable ally, and generational change explain the new warmth",
+    "section": "asia"
+  },
+  {
+    "guid": "62d01eb1-d5bc-45df-a364-e07c6331888e",
+    "title": "China is opening up to the world, 30 days at a time",
+    "link": "https://www.economist.com/china/2026/12/07/china-is-opening-up-to-the-world-30-days-at-a-time",
+    "pubdate": "Mon, 07 Dec 2026 16:36:43 +0000",
+    "description": "Visa-free travel is boosting tourism and, China hopes, its image",
+    "section": "china"
+  },
+  {
+    "guid": "83d31add-7f43-4ce9-9752-778bc216ba51",
+    "title": "Bartleby newsletter: Agents are even more irritating than people",
+    "link": "https://www.economist.com/business/2026/12/07/bartleby-newsletter-agents-are-even-more-irritating-than-people",
+    "pubdate": "Mon, 07 Dec 2026 15:13:47 +0000",
+    "description": "Andrew Palmer, our Bartleby columnist, on the role of AI in justice and management",
+    "section": "business"
+  },
+  {
+    "guid": "f61df5e0-6d6f-4e44-b71e-e2a0ed1a1588",
+    "title": "Hoist by its own petard: MAGA’s obsession with civilisation",
+    "link": "https://www.economist.com/by-invitation/2026/12/07/hoist-by-its-own-petard-magas-obsession-with-civilisation",
+    "pubdate": "Mon, 07 Dec 2026 14:57:33 +0000",
+    "description": "Crusades that justify conflict abroad and violence at home have made Donald Trump’s tent much smaller, writes Sumantra Maitra",
+    "section": "by-invitation"
+  },
+  {
+    "guid": "d2402881-c78b-4072-ab62-b2d8f8cbe6a5",
+    "title": "The Climate Issue newsletter: The greatest geoscientific show on Earth",
+    "link": "https://www.economist.com/science-and-technology/2026/12/07/the-climate-issue-newsletter-the-greatest-geoscientific-show-on-earth",
+    "pubdate": "Mon, 07 Dec 2026 12:41:16 +0000",
+    "description": "Oliver Morton, our planetary-affairs editor, at the annual gathering of the American Geophysical Union",
+    "section": "science-and-technology"
+  },
+  {
+    "guid": "55aa8a34-8629-476c-af5e-0460ddf00224",
+    "title": "Cryptonite: has AI cracked bitcoin?",
+    "link": "https://www.economist.com/podcasts/2026/12/07/cryptonite-has-ai-cracked-bitcoin",
+    "pubdate": "Mon, 07 Dec 2026 11:49:30 +0000",
+    "description": "Also on the daily podcast: report card on Nepal’s PM and over-exercise",
+    "section": "podcasts"
+  },
+  {
+    "guid": "087d4566-63d3-4d60-9e3c-a86900aa7ad4",
+    "title": "Staying fit with age",
+    "link": "https://www.economist.com/letters/2026/12/07/staying-fit-with-age",
+    "pubdate": "Mon, 07 Dec 2026 10:51:23 +0000",
+    "description": "Readers provide tips for keeping active and healthy",
+    "section": "letters"
+  },
+  {
+    "guid": "37d04438-e626-455c-b8ef-749f47e67b0e",
+    "title": "Why democracies must outproduce China",
+    "link": "https://www.economist.com/podcasts/2026/12/07/why-democracies-must-outproduce-china",
+    "pubdate": "Mon, 07 Dec 2026 10:10:45 +0000",
+    "description": "A handpicked article read aloud from the latest issue of The Economist",
+    "section": "podcasts"
+  },
+  {
+    "guid": "cc048da6-bda2-4c3b-a43b-734bb4639c39",
+    "title": "Why a President Marine Le Pen could cripple the EU",
+    "link": "https://www.economist.com/europe/2026/12/06/why-a-president-marine-le-pen-could-cripple-the-eu",
+    "pubdate": "Sun, 06 Dec 2026 18:39:06 +0000",
+    "description": "The leader of France’s populist right thinks Europe is a tool of Germany",
+    "section": "europe"
+  },
+  {
+    "guid": "800231b6-1dca-4ef1-9d17-904c7dc9b634",
+    "title": "The stock market has become impossible to value",
+    "link": "https://www.economist.com/finance-and-economics/2026/12/06/the-stock-market-has-become-impossible-to-value",
+    "pubdate": "Sun, 06 Dec 2026 18:19:02 +0000",
+    "description": "Soaring earnings are confounding the usual gauges",
+    "section": "finance-and-economics"
+  },
+  {
+    "guid": "e89ef5fd-5603-4daf-8265-f403b63b19be",
+    "title": "China’s oil giants are winning big from the Gulf crisis",
+    "link": "https://www.economist.com/business/2026/12/06/chinas-oil-giants-are-winning-big-from-the-gulf-crisis",
+    "pubdate": "Sun, 06 Dec 2026 18:17:17 +0000",
+    "description": "But it could cause lasting troubles",
+    "section": "business"
+  },
+  {
+    "guid": "cbaed907-68fd-45a7-bf38-72bcb8568a1c",
+    "title": "Americans, anxious about costs, are spending as if they aren’t",
+    "link": "https://www.economist.com/united-states/2026/12/06/americans-anxious-about-costs-are-spending-as-if-they-arent",
+    "pubdate": "Sun, 06 Dec 2026 15:02:31 +0000",
+    "description": "Consumers say living standards were better in the past. Their choices suggest something different",
+    "section": "united-states"
+  },
+  {
     "guid": "dfdac9b4-1fa6-4960-9d36-173a2346a0cc",
     "title": "India’s lawmakers have just made things worse",
     "link": "https://www.economist.com/asia/2026/12/06/indias-lawmakers-have-just-made-things-worse",
