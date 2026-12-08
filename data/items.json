@@ -1,5 +1,93 @@
 [
   {
+    "guid": "d9fbb5d9-fae0-4ed6-bb02-1c6048011616",
+    "title": "Blighty newsletter: Andy Burnham’s PR job",
+    "link": "https://www.economist.com/britain/2026/12/08/blighty-newsletter-andy-burnhams-pr-job",
+    "pubdate": "Tue, 08 Dec 2026 17:58:40 +0000",
+    "description": "Could Britain switch to proportional representation? Hugo Gye, our political correspondent, investigates",
+    "section": "britain"
+  },
+  {
+    "guid": "b15a4bee-4c92-4761-b1c7-7ecce1b1f99a",
+    "title": "Reforms are making China’s courts more just. AI is helping, too",
+    "link": "https://www.economist.com/china/2026/12/08/reforms-are-making-chinas-courts-more-just-ai-is-helping-too",
+    "pubdate": "Tue, 08 Dec 2026 17:28:02 +0000",
+    "description": "But the legal system offers little protection to those who cross the Communist Party",
+    "section": "china"
+  },
+  {
+    "guid": "7445f5a3-a2e8-4ffe-8cde-09880df31f19",
+    "title": "Analysing Africa newsletter: Has Abiy Ahmed staged a constitutional power-grab?",
+    "link": "https://www.economist.com/middle-east-and-africa/2026/12/08/analysing-africa-newsletter-has-abiy-ahmed-staged-a-constitutional-power-grab",
+    "pubdate": "Tue, 08 Dec 2026 17:04:50 +0000",
+    "description": "Tom Gardner, our Africa correspondent, on President Abiy Ahmed’s sweeping reforms",
+    "section": "middle-east-and-africa"
+  },
+  {
+    "guid": "81f0bde6-fc77-4504-8189-a7c56aa8e399",
+    "title": "China’s safety-net furore",
+    "link": "https://www.economist.com/podcasts/2026/12/08/chinas-safety-net-furore",
+    "pubdate": "Tue, 08 Dec 2026 16:11:04 +0000",
+    "description": "Our weekly podcast on China. This week, why millions of Chinese aren’t sold on social security",
+    "section": "podcasts"
+  },
+  {
+    "guid": "1b006d5a-cf9c-4907-ac82-d838fc5dd248",
+    "title": "A modest proposal for an immodest president",
+    "link": "https://www.economist.com/leaders/2026/12/08/a-modest-proposal-for-an-immodest-president",
+    "pubdate": "Tue, 08 Dec 2026 15:43:56 +0000",
+    "description": "How to misappropriate money and defile America’s capital",
+    "section": "leaders"
+  },
+  {
+    "guid": "dace5558-fe1d-41ef-8a8d-25c95e6c5d51",
+    "title": "India is building the electronics stack from the ground up",
+    "link": "https://www.economist.com/by-invitation/2026/12/08/india-is-building-the-electronics-stack-from-the-ground-up",
+    "pubdate": "Tue, 08 Dec 2026 14:23:39 +0000",
+    "description": "It won’t be slowed by other countries’ attempts to put obstacles in its way, writes Ashwini Vaishnaw, the country’s IT minister",
+    "section": "by-invitation"
+  },
+  {
+    "guid": "7214e459-e1c4-4a8a-bf3a-5f9e664ecd55",
+    "title": "The price of Princess Diana’s revenge",
+    "link": "https://www.economist.com/culture/2026/12/08/the-price-of-princess-dianas-revenge",
+    "pubdate": "Tue, 08 Dec 2026 12:53:17 +0000",
+    "description": "One of the most famous dresses in history heads to auction",
+    "section": "culture"
+  },
+  {
+    "guid": "016c873b-3a6f-4a02-9eb0-db58c46bf95d",
+    "title": "How to tame your dragon: out-making China",
+    "link": "https://www.economist.com/podcasts/2026/12/08/how-to-tame-your-dragon-out-making-china",
+    "pubdate": "Tue, 08 Dec 2026 11:10:27 +0000",
+    "description": "Also on the daily podcast: how Anthropic’s employees will splash all their cash and a look at “cycle-syncing” by female athletes",
+    "section": "podcasts"
+  },
+  {
+    "guid": "391ca7b6-a058-4192-b6f1-4fd0ebb5c12e",
+    "title": "The War Room newsletter: Encode the laws of war into killer robots",
+    "link": "https://www.economist.com/international/2026/12/08/the-war-room-newsletter-encode-the-laws-of-war-into-killer-robots",
+    "pubdate": "Tue, 08 Dec 2026 11:07:29 +0000",
+    "description": "Kenneth Cukier, our deputy executive editor, makes the case for humane autonomous weapons",
+    "section": "international"
+  },
+  {
+    "guid": "a52c2259-dad0-46aa-ac04-98d2f037f5b5",
+    "title": "How to curb killer robots",
+    "link": "https://www.economist.com/podcasts/2026/12/08/how-to-curb-killer-robots",
+    "pubdate": "Tue, 08 Dec 2026 09:15:22 +0000",
+    "description": "A handpicked article read aloud from the latest issue of The Economist",
+    "section": "podcasts"
+  },
+  {
+    "guid": "49dbe389-6e83-4218-b961-87b2f712e19a",
+    "title": "Stock markets are tuning out Trump on tariffs",
+    "link": "https://www.economist.com/finance-and-economics/2026/12/07/stock-markets-are-tuning-out-trump-on-tariffs",
+    "pubdate": "Mon, 07 Dec 2026 21:49:59 +0000",
+    "description": "But oil traders still watch the White House",
+    "section": "finance-and-economics"
+  },
+  {
     "guid": "99bec5ce-67d8-4939-9066-0b3585e21af4",
     "title": "The screen-time theory of teenage mental health needs a rethink",
     "link": "https://www.economist.com/graphic-detail/2026/12/07/the-screen-time-theory-of-teenage-mental-health-needs-a-rethink",
@@ -25,8 +113,8 @@
   },
   {
     "guid": "5acbbe87-56e0-4ee0-9cf4-ef53210d48b2",
-    "title": "Gadi Eisenkot’s bid to form Israel’s government is a risky gamble",
-    "link": "https://www.economist.com/middle-east-and-africa/2026/12/07/gadi-eisenkots-bid-to-form-israels-government-is-a-risky-gamble",
+    "title": "Gadi Eisenkot’s bid to form Israel’s government is a gamble",
+    "link": "https://www.economist.com/middle-east-and-africa/2026/12/07/gadi-eisenkots-bid-to-form-israels-government-is-a-gamble",
     "pubdate": "Mon, 07 Dec 2026 17:12:41 +0000",
     "description": "After weeks of coalition talks, he has a narrow path to power",
     "section": "middle-east-and-africa"
