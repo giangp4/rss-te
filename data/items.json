@@ -1,5 +1,445 @@
 [
   {
+    "guid": "501be9d3-d8eb-40da-8da2-1865ae3f39ca",
+    "title": "What the biggest and newest Guggenheim reveals",
+    "link": "https://www.economist.com/culture/2026/12/10/what-the-biggest-and-newest-guggenheim-reveals",
+    "pubdate": "Thu, 10 Dec 2026 18:32:13 +0000",
+    "description": "Art museums are brands as well as buildings",
+    "section": "culture"
+  },
+  {
+    "guid": "163986db-b043-4a2d-87ce-9a3bbe04601c",
+    "title": "The Ukraine war is among the deadliest in two centuries",
+    "link": "https://www.economist.com/graphic-detail/2026/12/10/the-ukraine-war-is-among-the-deadliest-in-two-centuries",
+    "pubdate": "Thu, 10 Dec 2026 18:18:02 +0000",
+    "description": "Our analysis of historical conflicts",
+    "section": "graphic-detail"
+  },
+  {
+    "guid": "23dcd82a-be11-46d8-95b2-e865243d9def",
+    "title": "A trip to the home of IKEA",
+    "link": "https://www.economist.com/podcasts/2026/12/10/a-trip-to-the-home-of-ikea",
+    "pubdate": "Thu, 10 Dec 2026 17:02:21 +0000",
+    "description": "Our podcast on markets, the economy and business. This week, we take a long sheet of paper, a tiny pencil and get lost in the flat-pack furniture business",
+    "section": "podcasts"
+  },
+  {
+    "guid": "efdffe2d-cd53-4d01-90ae-4b88718d29bd",
+    "title": "Essential India newsletter: What ails Indian aviation?",
+    "link": "https://www.economist.com/asia/2026/12/10/essential-india-newsletter-what-ails-indian-aviation",
+    "pubdate": "Thu, 10 Dec 2026 14:51:03 +0000",
+    "description": "Leo Mirani, our Ashoka columnist, on why passenger numbers are dropping and ticket prices rising",
+    "section": "asia"
+  },
+  {
+    "guid": "64b093d9-a057-44e7-91b2-74436d78e022",
+    "title": "Michael Caine rose from poor boy to star",
+    "link": "https://www.economist.com/obituary/2026/12/10/michael-caine-rose-from-poor-boy-to-star",
+    "pubdate": "Thu, 10 Dec 2026 14:07:35 +0000",
+    "description": "Onr of the world’s best-loved actors died on December 1st, aged 93",
+    "section": "obituary"
+  },
+  {
+    "guid": "37080389-077d-465b-9501-4077f88149ee",
+    "title": "The best films of 2026, as picked by The Economist",
+    "link": "https://www.economist.com/culture/2026/12/10/the-best-films-of-2026-as-picked-by-the-economist",
+    "pubdate": "Thu, 10 Dec 2026 14:07:35 +0000",
+    "description": "Sheep and soldiers, chefs and CIA agents starred in the best movies of the year",
+    "section": "culture"
+  },
+  {
+    "guid": "9bdedab8-4f66-4de2-a93c-87620e93f198",
+    "title": "Economic data, commodities and markets",
+    "link": "https://www.economist.com/economic-and-financial-indicators/2026/12/10/economic-data-commodities-and-markets",
+    "pubdate": "Thu, 10 Dec 2026 14:07:35 +0000",
+    "description": "",
+    "section": "economic-and-financial-indicators"
+  },
+  {
+    "guid": "3ef67b3d-9126-458b-9997-6b8c8fe7f889",
+    "title": "Why J.R.R. Tolkien never goes out of date",
+    "link": "https://www.economist.com/culture/2026/12/10/why-jrr-tolkien-never-goes-out-of-date",
+    "pubdate": "Thu, 10 Dec 2026 14:07:35 +0000",
+    "description": "So long as power corrupts, evil rings will seem relevant",
+    "section": "culture"
+  },
+  {
+    "guid": "16a261e0-4b04-47b7-8d67-8a1af571e5d1",
+    "title": "Where can you find the world’s most underrated museum?",
+    "link": "https://www.economist.com/culture/2026/12/10/where-can-you-find-the-worlds-most-underrated-museum",
+    "pubdate": "Thu, 10 Dec 2026 14:07:35 +0000",
+    "description": "One of the largest collections of Van Goghs is tucked in a forest. It’s worth the trek",
+    "section": "culture"
+  },
+  {
+    "guid": "e9405081-39cd-4031-91b7-e43e435b39b6",
+    "title": "AI has weakened the cryptography underpinning the digital economy",
+    "link": "https://www.economist.com/science-and-technology/2026/12/10/ai-has-weakened-the-cryptography-underpinning-the-digital-economy",
+    "pubdate": "Thu, 10 Dec 2026 14:07:35 +0000",
+    "description": "The race to find provably secure alternatives has intensified",
+    "section": "science-and-technology"
+  },
+  {
+    "guid": "7381e88f-198f-4999-8f00-3af530f0e4c8",
+    "title": "The danger of giving your boss feedback",
+    "link": "https://www.economist.com/business/2026/12/10/the-danger-of-giving-your-boss-feedback",
+    "pubdate": "Thu, 10 Dec 2026 14:07:35 +0000",
+    "description": "Lots of managers claim to welcome constructive criticism. Until they get it",
+    "section": "business"
+  },
+  {
+    "guid": "b4fe202e-9f6c-4a3c-b377-1c3e18ce644f",
+    "title": "The boss of Germany’s warship champion has big ambitions",
+    "link": "https://www.economist.com/business/2026/12/10/the-boss-of-germanys-warship-champion-has-big-ambitions",
+    "pubdate": "Thu, 10 Dec 2026 14:07:35 +0000",
+    "description": "Oliver Burkhard wants Europe’s shipyards to scale up—and consolidate",
+    "section": "business"
+  },
+  {
+    "guid": "ae496953-7375-4ee3-8272-4d897695ed18",
+    "title": "China may have found a new way to steal American AI",
+    "link": "https://www.economist.com/business/2026/12/10/china-may-have-found-a-new-way-to-steal-american-ai",
+    "pubdate": "Thu, 10 Dec 2026 14:07:35 +0000",
+    "description": "Providers of training data are under fire for their work with Chinese customers",
+    "section": "business"
+  },
+  {
+    "guid": "73fa877f-a876-432c-a77e-16d6bacc7550",
+    "title": "Space: The final frontier of war",
+    "link": "https://www.economist.com/international/2026/12/10/space-the-final-frontier-of-war",
+    "pubdate": "Thu, 10 Dec 2026 14:07:35 +0000",
+    "description": "Countries are taking up arms in space",
+    "section": "international"
+  },
+  {
+    "guid": "cac4e085-930f-45e2-be20-981aa9e3f3e4",
+    "title": "Chinese officials are taking a swing at golf",
+    "link": "https://www.economist.com/china/2026/12/10/chinese-officials-are-taking-a-swing-at-golf",
+    "pubdate": "Thu, 10 Dec 2026 14:07:35 +0000",
+    "description": "The sport may be too bourgeois for the Communist Party",
+    "section": "china"
+  },
+  {
+    "guid": "54cef008-3419-4076-a858-29368e19dae4",
+    "title": "China shelters its universities and their staff from outsiders",
+    "link": "https://www.economist.com/china/2026/12/10/china-shelters-its-universities-and-their-staff-from-outsiders",
+    "pubdate": "Thu, 10 Dec 2026 14:07:35 +0000",
+    "description": "The costs of a paranoid policy are becoming more apparent",
+    "section": "china"
+  },
+  {
+    "guid": "a4c40212-744f-4a17-ab4f-fdde80cf74c7",
+    "title": "The Nvidia scandal might be good for South-East Asia",
+    "link": "https://www.economist.com/asia/2026/12/10/the-nvidia-scandal-might-be-good-for-south-east-asia",
+    "pubdate": "Thu, 10 Dec 2026 14:07:35 +0000",
+    "description": "Manic data-centre construction was overwhelming regulators",
+    "section": "asia"
+  },
+  {
+    "guid": "f9e0e9dc-5b26-4ac0-8c8f-775f01494a45",
+    "title": "Can a deal with Donald Trump save Canada’s carmakers?",
+    "link": "https://www.economist.com/the-americas/2026/12/10/can-a-deal-with-donald-trump-save-canadas-carmakers",
+    "pubdate": "Thu, 10 Dec 2026 14:07:35 +0000",
+    "description": "A big deadline looms",
+    "section": "the-americas"
+  },
+  {
+    "guid": "7cd94791-e7bb-4031-83d2-accf803eb43e",
+    "title": "Brazil promises new cuts. Investors want a lot more",
+    "link": "https://www.economist.com/the-americas/2026/12/10/brazil-promises-new-cuts-investors-want-a-lot-more",
+    "pubdate": "Thu, 10 Dec 2026 14:07:35 +0000",
+    "description": "Members of congress will resist reforms that threaten their spending power",
+    "section": "the-americas"
+  },
+  {
+    "guid": "e6709fe3-aac7-4986-ac01-51c2effcd572",
+    "title": "How rural land markets challenge the power of chiefs",
+    "link": "https://www.economist.com/middle-east-and-africa/2026/12/10/how-rural-land-markets-challenge-the-power-of-chiefs",
+    "pubdate": "Thu, 10 Dec 2026 14:07:35 +0000",
+    "description": "Africa’s patchwork land law is under pressure",
+    "section": "middle-east-and-africa"
+  },
+  {
+    "guid": "52896e03-43c1-48b7-abb2-cf987647f9f4",
+    "title": "The bus barons who rule the streets of Lagos",
+    "link": "https://www.economist.com/middle-east-and-africa/2026/12/10/the-bus-barons-who-rule-the-streets-of-lagos",
+    "pubdate": "Thu, 10 Dec 2026 14:07:35 +0000",
+    "description": "The union that runs the city’s buses has outsize political influence",
+    "section": "middle-east-and-africa"
+  },
+  {
+    "guid": "560a5cb1-fd21-4f01-8c88-b4ce37d010c1",
+    "title": "Is Qatar’s soft power going soft?",
+    "link": "https://www.economist.com/middle-east-and-africa/2026/12/10/is-qatars-soft-power-going-soft",
+    "pubdate": "Thu, 10 Dec 2026 14:07:35 +0000",
+    "description": "The Gulf’s busiest mediator finds itself short of cash, results and friends in Washington",
+    "section": "middle-east-and-africa"
+  },
+  {
+    "guid": "a6a1b9fa-3555-4815-a0e0-aa3e86e99dca",
+    "title": "Why does Congress need to “protect” college sports?",
+    "link": "https://www.economist.com/united-states/2026/12/10/why-does-congress-need-to-protect-college-sports",
+    "pubdate": "Thu, 10 Dec 2026 14:07:35 +0000",
+    "description": "America faces worthier challenges than finding new ways to exploit young athletes",
+    "section": "united-states"
+  },
+  {
+    "guid": "b7123ab7-5ba4-434b-a505-f7650ee53617",
+    "title": "Hizbullah is refusing to give up its arms",
+    "link": "https://www.economist.com/middle-east-and-africa/2026/12/10/hizbullah-is-refusing-to-give-up-its-arms",
+    "pubdate": "Thu, 10 Dec 2026 14:07:35 +0000",
+    "description": "Protests by its supporters are rocking Beirut",
+    "section": "middle-east-and-africa"
+  },
+  {
+    "guid": "f1effc74-8ed1-43d3-b0a6-a3a2cf095515",
+    "title": "Congressional Democrats want to shake up relations with Israel",
+    "link": "https://www.economist.com/united-states/2026/12/10/congressional-democrats-want-to-shake-up-relations-with-israel",
+    "pubdate": "Thu, 10 Dec 2026 14:07:35 +0000",
+    "description": "The effects of shifting power in Jerusalem and Washington",
+    "section": "united-states"
+  },
+  {
+    "guid": "2260354b-9bac-4378-8d2d-05c5a684c3ff",
+    "title": "Seeking limits on deportations",
+    "link": "https://www.economist.com/united-states/2026/12/10/seeking-limits-on-deportations",
+    "pubdate": "Thu, 10 Dec 2026 14:07:35 +0000",
+    "description": "The Supreme Court considers the legality of methods to deter migrants",
+    "section": "united-states"
+  },
+  {
+    "guid": "5af923d3-653a-4286-8be9-3191bc6ed553",
+    "title": "Hollywood wants a handout from Congress",
+    "link": "https://www.economist.com/united-states/2026/12/10/hollywood-wants-a-handout-from-congress",
+    "pubdate": "Thu, 10 Dec 2026 14:07:35 +0000",
+    "description": "Global film subsidies have become as popular as popcorn",
+    "section": "united-states"
+  },
+  {
+    "guid": "8425016c-d30d-49d5-8e34-18ffbf679e1a",
+    "title": "The millionaires v Zohran Mamdani",
+    "link": "https://www.economist.com/united-states/2026/12/10/the-millionaires-v-zohran-mamdani",
+    "pubdate": "Thu, 10 Dec 2026 14:07:35 +0000",
+    "description": "New York’s mayor wants to test the limits of a tax-and-spend agenda",
+    "section": "united-states"
+  },
+  {
+    "guid": "ae50bc06-f027-4d74-9eff-d413e5364947",
+    "title": "A haven for dissenting Russians is turning against them",
+    "link": "https://www.economist.com/europe/2026/12/10/a-haven-for-dissenting-russians-is-turning-against-them",
+    "pubdate": "Thu, 10 Dec 2026 14:07:35 +0000",
+    "description": "Nationalists in Latvia are revoking visas for exiled journalists and others",
+    "section": "europe"
+  },
+  {
+    "guid": "b76d3e91-9ab0-4ace-b4c4-ae1638064a5d",
+    "title": "With the race for 2028 wide open, Gavin Newsom prepares his case",
+    "link": "https://www.economist.com/united-states/2026/12/10/with-the-race-for-2028-wide-open-gavin-newsom-prepares-his-case",
+    "pubdate": "Thu, 10 Dec 2026 14:07:35 +0000",
+    "description": "The governor of California must convince his party that his record is a benefit, not a burden",
+    "section": "united-states"
+  },
+  {
+    "guid": "31de3c17-ba9a-4620-ac70-f05b90f988d9",
+    "title": "How to win friends and influence policymakers in Brussels",
+    "link": "https://www.economist.com/europe/2026/12/10/how-to-win-friends-and-influence-policymakers-in-brussels",
+    "pubdate": "Thu, 10 Dec 2026 14:07:35 +0000",
+    "description": "The rise and rise of the influence-peddler",
+    "section": "europe"
+  },
+  {
+    "guid": "3167c0a4-f116-417e-8ff6-9cd4b3ba7c58",
+    "title": "To escape wartime angst, Ukrainians go mushroom-picking",
+    "link": "https://www.economist.com/europe/2026/12/10/to-escape-wartime-angst-ukrainians-go-mushroom-picking",
+    "pubdate": "Thu, 10 Dec 2026 14:07:35 +0000",
+    "description": "The calm of the woods offers respite from the blitz, for a while",
+    "section": "europe"
+  },
+  {
+    "guid": "4497dd3f-b212-4d55-b1bd-b53f5c79f33a",
+    "title": "The Irish are turning against immigration",
+    "link": "https://www.economist.com/europe/2026/12/10/the-irish-are-turning-against-immigration",
+    "pubdate": "Thu, 10 Dec 2026 14:07:35 +0000",
+    "description": "Blame a surge of asylum-seekers arriving via Britain",
+    "section": "europe"
+  },
+  {
+    "guid": "40530002-8568-47ee-a808-d55c67fa01c5",
+    "title": "Zoë Bread and the future of politics",
+    "link": "https://www.economist.com/britain/2026/12/10/zoe-bread-and-the-future-of-politics",
+    "pubdate": "Thu, 10 Dec 2026 14:07:35 +0000",
+    "description": "Hero, villain and the way things are going",
+    "section": "britain"
+  },
+  {
+    "guid": "0e92bf1a-f01d-4a50-8f37-bce04f67be20",
+    "title": "British politicians are still in a mess over transgender matters",
+    "link": "https://www.economist.com/britain/2026/12/10/british-politicians-are-still-in-a-mess-over-transgender-matters",
+    "pubdate": "Thu, 10 Dec 2026 14:07:35 +0000",
+    "description": "Labour’s Conversion Practices Bill may do more harm than good",
+    "section": "britain"
+  },
+  {
+    "guid": "d540fb29-d7e1-4d1c-a08d-05d5ae22161c",
+    "title": "The long-awaited Fury-Joshua showdown closes a golden chapter",
+    "link": "https://www.economist.com/britain/2026/12/10/the-long-awaited-fury-joshua-showdown-closes-a-golden-chapter",
+    "pubdate": "Thu, 10 Dec 2026 14:07:35 +0000",
+    "description": "Britain’s star heavyweight boxers slug it out",
+    "section": "britain"
+  },
+  {
+    "guid": "1afc11f6-3e17-4650-ba11-265fc88d894c",
+    "title": "Low-paid migrants are the latest liability on Britain’s balance-sheet",
+    "link": "https://www.economist.com/britain/2026/12/10/low-paid-migrants-are-the-latest-liability-on-britains-balance-sheet",
+    "pubdate": "Thu, 10 Dec 2026 14:07:35 +0000",
+    "description": "They save money in the short term, but are costly in the long run",
+    "section": "britain"
+  },
+  {
+    "guid": "71cd9a07-a7d3-47f2-9fd6-9877a34e942d",
+    "title": "British business is divided on whether to rejoin the EU",
+    "link": "https://www.economist.com/britain/2026/12/10/british-business-is-divided-on-whether-to-rejoin-the-eu",
+    "pubdate": "Thu, 10 Dec 2026 14:07:35 +0000",
+    "description": "A lack of consensus among companies is a major obstacle",
+    "section": "britain"
+  },
+  {
+    "guid": "02314634-0cfb-4310-aea8-ec504b7d8c1f",
+    "title": "Should the European Union’s cohesion policy be phased out?",
+    "link": "https://www.economist.com/letters/2026/12/10/should-the-european-unions-cohesion-policy-be-phased-out",
+    "pubdate": "Thu, 10 Dec 2026 14:07:34 +0000",
+    "description": "Also this week, low fertility and eldercare, humanoid robots, young people having less sex",
+    "section": "letters"
+  },
+  {
+    "guid": "ec39f855-8675-4ccd-872e-b5b78a206f7a",
+    "title": "What to do about the increasing risk of war in space",
+    "link": "https://www.economist.com/leaders/2026/12/10/what-to-do-about-the-increasing-risk-of-war-in-space",
+    "pubdate": "Thu, 10 Dec 2026 14:07:34 +0000",
+    "description": "The laws of war apply in orbit, too",
+    "section": "leaders"
+  },
+  {
+    "guid": "e4b8b78d-b3b8-47a2-824e-321e776a374e",
+    "title": "How to stave off a cryptographic crisis",
+    "link": "https://www.economist.com/leaders/2026/12/10/how-to-stave-off-a-cryptographic-crisis",
+    "pubdate": "Thu, 10 Dec 2026 14:07:34 +0000",
+    "description": "The world must prepare to replace its encryption methods again and again",
+    "section": "leaders"
+  },
+  {
+    "guid": "af2407e0-4cab-4d8e-a03b-c876dd66df3b",
+    "title": "Business",
+    "link": "https://www.economist.com/the-world-this-week/2026/12/10/business",
+    "pubdate": "Thu, 10 Dec 2026 14:07:34 +0000",
+    "description": "",
+    "section": "the-world-this-week"
+  },
+  {
+    "guid": "a6c82bb6-e072-434b-b8c5-eebd862eeb38",
+    "title": "Politics",
+    "link": "https://www.economist.com/the-world-this-week/2026/12/10/politics",
+    "pubdate": "Thu, 10 Dec 2026 14:07:34 +0000",
+    "description": "",
+    "section": "the-world-this-week"
+  },
+  {
+    "guid": "f34905dd-68d8-4fb2-acd4-626a8124a990",
+    "title": "Cartoon: Donald Trump’s ballroom",
+    "link": "https://www.economist.com/the-world-this-week/2026/12/10/cartoon-donald-trumps-ballroom",
+    "pubdate": "Thu, 10 Dec 2026 13:24:47 +0000",
+    "description": "A lighter take on the news",
+    "section": "the-world-this-week"
+  },
+  {
+    "guid": "dd0ad8e8-4bdc-4b25-8e58-ed4618a8c011",
+    "title": "Russia is responding to a souring economy with greater repression",
+    "link": "https://www.economist.com/briefing/2026/12/10/russia-is-responding-to-a-souring-economy-with-greater-repression",
+    "pubdate": "Thu, 10 Dec 2026 11:25:22 +0000",
+    "description": "Maintaining the war machine is hurting civilian businesses",
+    "section": "briefing"
+  },
+  {
+    "guid": "f861f084-1be5-4550-8c14-52e2bcc7ae4f",
+    "title": "A surprising, welcome shift in China’s justice system",
+    "link": "https://www.economist.com/leaders/2026/12/10/a-surprising-welcome-shift-in-chinas-justice-system",
+    "pubdate": "Thu, 10 Dec 2026 11:19:03 +0000",
+    "description": "Courts are getting fairer, so long as they don’t threaten the party",
+    "section": "leaders"
+  },
+  {
+    "guid": "72b8c3ba-a879-4437-97dc-fe8fdd9b35a2",
+    "title": "Solve a problem, like Maria? Change in Venezuela",
+    "link": "https://www.economist.com/podcasts/2026/12/10/solve-a-problem-like-maria-change-in-venezuela",
+    "pubdate": "Thu, 10 Dec 2026 11:05:34 +0000",
+    "description": "Also on the daily podcast: crypto corruption runs rampant in Ukraine and a little black dress with an outsize price tag",
+    "section": "podcasts"
+  },
+  {
+    "guid": "e781619d-a165-4d05-8f95-a281b1f406cb",
+    "title": "War or no war, Abu Dhabi wants to be the capital of capital",
+    "link": "https://www.economist.com/finance-and-economics/2026/12/10/war-or-no-war-abu-dhabi-wants-to-be-the-capital-of-capital",
+    "pubdate": "Thu, 10 Dec 2026 10:10:45 +0000",
+    "description": "Its annual financial shindig was a show of ambition",
+    "section": "finance-and-economics"
+  },
+  {
+    "guid": "f61c08ab-4a8e-4bcf-a08c-d817eeee42ca",
+    "title": "A research-fraud scandal rattles economics",
+    "link": "https://www.economist.com/finance-and-economics/2026/12/10/a-research-fraud-scandal-rattles-economics",
+    "pubdate": "Thu, 10 Dec 2026 10:10:30 +0000",
+    "description": "It suggests economists are too often blinded by their love of natural experiments",
+    "section": "finance-and-economics"
+  },
+  {
+    "guid": "1eed0c44-ac58-4c9a-a353-b131cc0e2017",
+    "title": "A cure for tech addiction?",
+    "link": "https://www.economist.com/podcasts/2026/12/10/a-cure-for-tech-addiction",
+    "pubdate": "Thu, 10 Dec 2026 09:44:17 +0000",
+    "description": "A handpicked article read aloud from the latest issue of The Economist",
+    "section": "podcasts"
+  },
+  {
+    "guid": "80f3d48e-e287-4145-b7fa-1d75a7eac8cf",
+    "title": "Gadi Eisenkot has a bulging intray",
+    "link": "https://www.economist.com/middle-east-and-africa/2026/12/10/gadi-eisenkot-has-a-bulging-intray",
+    "pubdate": "Thu, 10 Dec 2026 09:41:32 +0000",
+    "description": "The incoming prime minister has a different tone. How will he govern?",
+    "section": "middle-east-and-africa"
+  },
+  {
+    "guid": "a7a74784-4fb8-42d8-a0c5-92ffeba8b8c8",
+    "title": "How Putin’s war is wrecking Russia",
+    "link": "https://www.economist.com/leaders/2026/12/10/how-putins-war-is-wrecking-russia",
+    "pubdate": "Thu, 10 Dec 2026 09:16:51 +0000",
+    "description": "In trying to destroy Ukraine, Russia’s despot has gravely wounded his own country",
+    "section": "leaders"
+  },
+  {
+    "guid": "6e6cbea1-789f-4908-97fa-8b630ff1f403",
+    "title": "Do blacklisted Russian firms still channel a vital alloy to America?",
+    "link": "https://www.economist.com/finance-and-economics/2026/12/09/do-blacklisted-russian-firms-still-channel-a-vital-alloy-to-america",
+    "pubdate": "Wed, 09 Dec 2026 22:23:54 +0000",
+    "description": "China may not be the only risky source of strategic metals",
+    "section": "finance-and-economics"
+  },
+  {
+    "guid": "f425476f-c94e-4eb5-8ac7-e45a79177f4f",
+    "title": "America needs more Buffett, less bitcoin",
+    "link": "https://www.economist.com/business/2026/12/09/america-needs-more-buffett-less-bitcoin",
+    "pubdate": "Wed, 09 Dec 2026 21:21:12 +0000",
+    "description": "The case for financial paternalism",
+    "section": "business"
+  },
+  {
+    "guid": "ba59f17b-dc73-45d8-80c0-7b84b6408047",
+    "title": "People prefer films that mirror their personalities",
+    "link": "https://www.economist.com/science-and-technology/2026/12/09/people-prefer-films-that-mirror-their-personalities",
+    "pubdate": "Wed, 09 Dec 2026 20:14:18 +0000",
+    "description": "Romcom fans come out well",
+    "section": "science-and-technology"
+  },
+  {
     "guid": "92e8cb10-7f8a-4f92-8839-d6f8868d8e14",
     "title": "NASA’s new pictures are as important as they are beautiful",
     "link": "https://www.economist.com/science-and-technology/2026/12/09/nasas-new-pictures-are-as-important-as-they-are-beautiful",
@@ -9,7 +449,7 @@
   },
   {
     "guid": "086dabc5-1c7b-452a-a4a3-5a2f958fede3",
-    "title": "Latin Americas new right-wing leaders are finding the going tough",
+    "title": "Latin America’s new right-wing leaders are finding the going tough",
     "link": "https://www.economist.com/the-americas/2026/12/09/latin-americas-new-right-wing-leaders-are-finding-the-going-tough",
     "pubdate": "Wed, 09 Dec 2026 19:28:58 +0000",
     "description": "Chile’s ultra-conservative president is off to an especially rocky start",
@@ -97,7 +537,7 @@
   },
   {
     "guid": "ab6cf67f-361c-4b31-b959-a03c683baf4b",
-    "title": "Is bitcoin dead, for real this time?",
+    "title": "Is Bitcoin dead, for real this time?",
     "link": "https://www.economist.com/finance-and-economics/2026/12/08/is-bitcoin-dead-for-real-this-time",
     "pubdate": "Tue, 08 Dec 2026 19:02:14 +0000",
     "description": "A cryptography breakthrough would be the final nail in the coffin",
@@ -156,7 +596,7 @@
     "title": "A modest proposal for an immodest president",
     "link": "https://www.economist.com/leaders/2026/12/08/a-modest-proposal-for-an-immodest-president",
     "pubdate": "Tue, 08 Dec 2026 15:43:56 +0000",
-    "description": "How to misappropriate money and defile America’s capital",
+    "description": "How to raise loads of money to beautify America",
     "section": "leaders"
   },
   {
@@ -241,8 +681,8 @@
   },
   {
     "guid": "c8ea83c6-9c01-459c-a4ae-2d9de6ff0d49",
-    "title": "K-Pop diplomacy: how Japan and South Korea are becoming friends",
-    "link": "https://www.economist.com/asia/2026/12/07/k-pop-diplomacy-how-japan-and-south-korea-are-becoming-friends",
+    "title": "K-Pop diplomacy: Japan and South Korea are becoming friends",
+    "link": "https://www.economist.com/asia/2026/12/07/k-pop-diplomacy-japan-and-south-korea-are-becoming-friends",
     "pubdate": "Mon, 07 Dec 2026 16:45:27 +0000",
     "description": "Menacing neighbours, an unreliable ally, and generational change explain the new warmth",
     "section": "asia"
@@ -324,7 +764,7 @@
     "title": "China’s oil giants are winning big from the Gulf crisis",
     "link": "https://www.economist.com/business/2026/12/06/chinas-oil-giants-are-winning-big-from-the-gulf-crisis",
     "pubdate": "Sun, 06 Dec 2026 18:17:17 +0000",
-    "description": "But it could cause lasting troubles",
+    "description": "But it could cause them lasting trouble",
     "section": "business"
   },
   {
