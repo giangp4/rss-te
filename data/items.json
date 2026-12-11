@@ -1,5 +1,77 @@
 [
   {
+    "guid": "2409f601-98ae-4e0d-a505-7f652513ec27",
+    "title": "Vladimir Putin’s conflict moves to Kyiv’s streets",
+    "link": "https://www.economist.com/europe/2026/12/11/vladimir-putins-conflict-moves-to-kyivs-streets",
+    "pubdate": "Fri, 11 Dec 2026 19:28:24 +0000",
+    "description": "A suspected car bomb suggests his agents are back at work in Ukraine",
+    "section": "europe"
+  },
+  {
+    "guid": "4c3e1bf4-08cf-4e7a-801c-9ea2bffbebaf",
+    "title": "Cover Story newsletter: How Putin’s war is wrecking Russia",
+    "link": "https://www.economist.com/the-world-this-week/2026/12/11/cover-story-newsletter-how-putins-war-is-wrecking-russia",
+    "pubdate": "Fri, 11 Dec 2026 18:55:36 +0000",
+    "description": "An exclusive look at how we designed our cover",
+    "section": "the-world-this-week"
+  },
+  {
+    "guid": "5546c7c5-cec7-4ad2-8c9d-747f95bf420c",
+    "title": "How long should you leave food on the table?",
+    "link": "https://www.economist.com/science-and-technology/2026/12/11/how-long-should-you-leave-food-on-the-table",
+    "pubdate": "Fri, 11 Dec 2026 17:34:34 +0000",
+    "description": "Our holiday guide to keeping stomach bugs at bay",
+    "section": "science-and-technology"
+  },
+  {
+    "guid": "0cb074a7-115d-4765-9eeb-5bfc8b289f63",
+    "title": "The next chapter in the Middle East",
+    "link": "https://www.economist.com/podcasts/2026/12/11/the-next-chapter-in-the-middle-east",
+    "pubdate": "Fri, 11 Dec 2026 16:18:07 +0000",
+    "description": "Our weekly podcast on America. This week, what politicians will do about Israel and Iran",
+    "section": "podcasts"
+  },
+  {
+    "guid": "b87be4b8-e60a-4f00-9091-49e7fa5d0153",
+    "title": "On a winter’s night 100 years ago, Agatha Christie vanished. Why?",
+    "link": "https://www.economist.com/christmas-specials/2026/12/11/on-a-winters-night-100-years-ago-agatha-christie-vanished-why",
+    "pubdate": "Fri, 11 Dec 2026 13:33:12 +0000",
+    "description": "The scandal she ignited in 1926 became a mystery that has lasted a century",
+    "section": "christmas-specials"
+  },
+  {
+    "guid": "53ba5bb8-2953-44e2-9417-1c47f034f12b",
+    "title": "What to watch this week",
+    "link": "https://www.economist.com/culture/2026/12/11/what-to-watch-this-week",
+    "pubdate": "Fri, 11 Dec 2026 11:26:52 +0000",
+    "description": "Speechwriters, divas and murderers feature on our list",
+    "section": "culture"
+  },
+  {
+    "guid": "3e75f289-e7e3-4a5a-ba9d-f4ffa395fd9f",
+    "title": "Drum Tower newsletter: An arms race in space",
+    "link": "https://www.economist.com/china/2026/12/11/drum-tower-newsletter-an-arms-race-in-space",
+    "pubdate": "Fri, 11 Dec 2026 11:12:08 +0000",
+    "description": "China is America’s new rival in orbit, writes Anton La Guardia, our diplomatic editor",
+    "section": "china"
+  },
+  {
+    "guid": "f433f366-259a-4e79-9d1b-67067d211521",
+    "title": "Hasta la vista, Bibi: Israel gets a new government",
+    "link": "https://www.economist.com/podcasts/2026/12/11/hasta-la-vista-bibi-israel-gets-a-new-government",
+    "pubdate": "Fri, 11 Dec 2026 10:53:35 +0000",
+    "description": "Also on the daily podcast: a notorious Chinese prison expands and a tribute to a gold-flecked archaeologist",
+    "section": "podcasts"
+  },
+  {
+    "guid": "d5f56f84-fc2d-419b-b03b-7815b48f4450",
+    "title": "2026 the year in photos",
+    "link": "https://www.economist.com/interactive/1843/2026/12/11/2026-the-year-in-photos",
+    "pubdate": "Fri, 11 Dec 2026 09:37:35 +0000",
+    "description": "Images that defined the past 12 months",
+    "section": "interactive"
+  },
+  {
     "guid": "501be9d3-d8eb-40da-8da2-1865ae3f39ca",
     "title": "What the biggest and newest Guggenheim reveals",
     "link": "https://www.economist.com/culture/2026/12/10/what-the-biggest-and-newest-guggenheim-reveals",
@@ -36,7 +108,7 @@
     "title": "Michael Caine rose from poor boy to star",
     "link": "https://www.economist.com/obituary/2026/12/10/michael-caine-rose-from-poor-boy-to-star",
     "pubdate": "Thu, 10 Dec 2026 14:07:35 +0000",
-    "description": "Onr of the world’s best-loved actors died on December 1st, aged 93",
+    "description": "One of the world’s best-loved actors died on December 1st, aged 93",
     "section": "obituary"
   },
   {
@@ -233,8 +305,8 @@
   },
   {
     "guid": "b76d3e91-9ab0-4ace-b4c4-ae1638064a5d",
-    "title": "With the race for 2028 wide open, Gavin Newsom prepares his case",
-    "link": "https://www.economist.com/united-states/2026/12/10/with-the-race-for-2028-wide-open-gavin-newsom-prepares-his-case",
+    "title": "Gavin Newsom is a fighter. Is that what America wants?",
+    "link": "https://www.economist.com/united-states/2026/12/10/gavin-newsom-is-a-fighter-is-that-what-america-wants",
     "pubdate": "Thu, 10 Dec 2026 14:07:35 +0000",
     "description": "The governor of California must convince his party that his record is a benefit, not a burden",
     "section": "united-states"
@@ -494,6 +566,14 @@
     "pubdate": "Wed, 09 Dec 2026 17:09:19 +0000",
     "description": "Our podcast on science and technology. This week, how one idea might explain the three biggest mysteries in physics",
     "section": "podcasts"
+  },
+  {
+    "guid": "073a5bd9-9d19-4602-bfa1-d1173d9ba37d",
+    "title": "The Economist Pro newsletter: Will China take all manufacturing?",
+    "link": "https://www.economist.com/business/2026/12/09/the-economist-pro-newsletter-will-china-take-all-manufacturing",
+    "pubdate": "Wed, 09 Dec 2026 14:14:23 +0000",
+    "description": "“A transformation has occurred in the past 15 years and there is little sign of it stopping,” writes Kenneth Cukier, our deputy executive editor",
+    "section": "business"
   },
   {
     "guid": "1a74001b-62a5-4187-8219-8b5abfa06651",
@@ -1328,6 +1408,14 @@
     "section": "asia"
   },
   {
+    "guid": "cdc532ce-068a-4ccf-a851-b27c5cb6310e",
+    "title": "The Economist Pro newsletter: Robots are coming",
+    "link": "https://www.economist.com/business/2026/12/02/the-economist-pro-newsletter-robots-are-coming",
+    "pubdate": "Wed, 02 Dec 2026 13:34:12 +0000",
+    "description": "Kenneth Cukier, our deputy executive editor, on the consequences of machine rise",
+    "section": "business"
+  },
+  {
     "guid": "52cf1c8f-0473-44dc-b937-7d5e950cf7a8",
     "title": "The Democrats’ plans to help Ukraine",
     "link": "https://www.economist.com/united-states/2026/12/02/the-democrats-plans-to-help-ukraine",
@@ -2142,6 +2230,14 @@
     "pubdate": "Wed, 25 Nov 2026 15:46:57 +0000",
     "description": "Too many people are getting cash intended for the most disabled",
     "section": "leaders"
+  },
+  {
+    "guid": "61a71cdf-852d-47a3-9062-82e9924e9ddc",
+    "title": "The Economist Pro newsletter: In praise of spectacular data",
+    "link": "https://www.economist.com/finance-and-economics/2026/11/25/the-economist-pro-newsletter-in-praise-of-spectacular-data",
+    "pubdate": "Wed, 25 Nov 2026 13:33:52 +0000",
+    "description": "Kenneth Cukier, our deputy executive editor, argues that the lifeblood of modern economies is not so much energy or AI, but information.",
+    "section": "finance-and-economics"
   },
   {
     "guid": "c525d337-e96c-4fcf-9dba-397c272eab04",
