@@ -1,5 +1,61 @@
 [
   {
+    "guid": "f16154b1-3116-49be-8bab-2e6e0d2ef455",
+    "title": "A series of sordid scandals discredits American sports betting",
+    "link": "https://www.economist.com/united-states/2026/12/12/a-series-of-sordid-scandals-discredits-american-sports-betting",
+    "pubdate": "Sat, 12 Dec 2026 16:41:13 +0000",
+    "description": "They are making clear the social cost of increased gambling",
+    "section": "united-states"
+  },
+  {
+    "guid": "654e9d95-79b9-49c8-b095-abd69d23bd8b",
+    "title": "Andy Burnham promised to end rough sleeping by Christmas",
+    "link": "https://www.economist.com/britain/2026/12/12/andy-burnham-promised-to-end-rough-sleeping-by-christmas",
+    "pubdate": "Sat, 12 Dec 2026 16:33:46 +0000",
+    "description": "How’s that going?",
+    "section": "britain"
+  },
+  {
+    "guid": "1bfe576d-145b-4d6e-bcf7-982790e65bc2",
+    "title": "A budget brawl exposed deep divides among Republicans",
+    "link": "https://www.economist.com/united-states/2026/12/12/a-budget-brawl-exposed-deep-divides-among-republicans",
+    "pubdate": "Sat, 12 Dec 2026 16:04:27 +0000",
+    "description": "Congress avoided a government shutdown. But a bigger fight is looming, and Democrats will have the upper hand",
+    "section": "united-states"
+  },
+  {
+    "guid": "0f7531fc-9ada-4a68-bc4c-deaaed766005",
+    "title": "Binyamin Netanyahu divided and diminished his country",
+    "link": "https://www.economist.com/middle-east-and-africa/2026/12/12/binyamin-netanyahu-divided-and-diminished-his-country",
+    "pubdate": "Sat, 12 Dec 2026 15:17:06 +0000",
+    "description": "Even out of office he will continue to split Israelis",
+    "section": "middle-east-and-africa"
+  },
+  {
+    "guid": "82d8a137-6ea5-4068-808d-c707bf27e57f",
+    "title": "Plot Twist newsletter: The best museums you’ve never heard of",
+    "link": "https://www.economist.com/culture/2026/12/12/plot-twist-newsletter-the-best-museums-youve-never-heard-of",
+    "pubdate": "Sat, 12 Dec 2026 11:49:15 +0000",
+    "description": "Alexandra Suich Bass, our culture editor, looks at the collections worth your time",
+    "section": "culture"
+  },
+  {
+    "guid": "c36e6e98-765b-4777-8014-a0317cbc8b00",
+    "title": "Checks and Balance newsletter: Medicare for Some",
+    "link": "https://www.economist.com/united-states/2026/12/12/checks-and-balance-newsletter-medicare-for-some",
+    "pubdate": "Sat, 12 Dec 2026 11:41:38 +0000",
+    "description": "John Prideaux, our executive editor, on what it would take to give all Americans health care",
+    "section": "united-states"
+  },
+  {
+    "guid": "bd33509a-2634-4ef5-8f3f-36e746c8c249",
+    "title": "Backstage in Amish Country",
+    "link": "https://www.economist.com/podcasts/2026/12/12/backstage-in-amish-country",
+    "pubdate": "Sat, 12 Dec 2026 09:00:00 +0000",
+    "description": "The small town where mega-concerts are made",
+    "section": "podcasts"
+  },
+  {
     "guid": "2409f601-98ae-4e0d-a505-7f652513ec27",
     "title": "Vladimir Putin’s conflict moves to Kyiv’s streets",
     "link": "https://www.economist.com/europe/2026/12/11/vladimir-putins-conflict-moves-to-kyivs-streets",
@@ -177,10 +233,10 @@
   },
   {
     "guid": "73fa877f-a876-432c-a77e-16d6bacc7550",
-    "title": "Space: The final frontier of war",
+    "title": "Space: the final frontier of war",
     "link": "https://www.economist.com/international/2026/12/10/space-the-final-frontier-of-war",
     "pubdate": "Thu, 10 Dec 2026 14:07:35 +0000",
-    "description": "Countries are taking up arms in space",
+    "description": "Countries are taking up arms in the cosmos",
     "section": "international"
   },
   {
